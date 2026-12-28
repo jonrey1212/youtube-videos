@@ -1,25 +1,32 @@
 # How to make one "What If" Short
 
-The user approved this exact style and voice on 28 December 2026, after rejecting two earlier ones. Match `what-if-the-moon-vanished.mp4`. Everything in `old/` was rejected: do not use it.
+On 28 December 2026 the user rejected three styles, then said this one is "literally exactly what I want": `what-if-you-stopped-sleeping.mp4`, made with `kit/`. Match it. Everything in `old/`, and the Moon video, was rejected: do not use them.
 
-## Voice (do not change)
-- `kit/say.py` as it is: Supertonic voice 8 at speed 1.08. It reads the whole script in ONE take. Never record line by line, slow it down, or add pauses or breaths: the user said that sounded like someone learning to read.
-- Write the way a person talks: contractions, flowing sentences joined with "and", "so", "then", "like". One dry joke. 55 to 75 words, about 20 to 27 seconds. Start with "So what if..." or straight inside the action. End on a line that runs back into the start.
-- Every fact checked against two good sources. If a claim is only roughly true, reword it until it is true.
+## Voice (approved, change nothing)
+`kit/say.py` as it is. One take of the whole script. Never record line by line, slow it down, or add breaths or pauses.
+
+## Script: this is what makes it work
+- Second person, present tense, deadpan. "You feel amazing. It's four in the morning and you're deep cleaning the fridge."
+- Short, plain sentences that sound spoken. 60 to 80 words, 22 to 30 seconds. Open with "What if you..." or "What if ..." in one line.
+- It is a little story that gets worse in clear steps (day one, day two / one minute, one hour / ten feet, a mile), not a list of facts. One or two real, surprising facts sit inside it, checked against two good sources.
+- Everyday, relatable detail beats big words. At least two jokes. The last line is a dry twist that changes what we just saw ("Because he's a coat.").
+- No swearing, gore, sexual content, real people, brands or known characters. Nothing that encourages copying something dangerous.
 
 ## Look
-- Main character: `guy()` in `kit/guy.py`, the stick figure in the teal hoodie and red shoes. His face, look, hands and tilt change on every line, his mouth moves with `talk(t)`, and he reacts to what happens. Never leave him standing still.
-- 5 to 7 shots, each 1.5 to 4 seconds, each a different place, distance and camera move. If a shot runs over 4 seconds, add a push-in or a new event half way.
-- Every shot has at least three depth layers, one light source with `glow()`, shading on round things, `vignette()`, and one clear event timed to a spoken word (`at('word')`), with a sound effect on that moment.
-- Include one side character or prop gag as strong as the crying crab. Use `spring()` and `ease()` for movement: nothing moves at constant speed or just appears.
-- New places, props, colours and gags every episode. Do not reuse the boat, the light switch, the crabs or the pole scene. Vary the time of day: not every video is at night.
-- Captions sit at y 1560. Keep faces and key objects clear of them and between y 200 and 1450. No gore, real people, brands or known characters.
+- The flat cartoon character from `kit/guy.js` (teal hoodie, spiky hair) standing inside real 3D sets from `kit/lib.js`: lamps, windows, shadows, blurred background, moving camera. Use `drawGuy` for him and draw other characters the same outlined way (see the coat in `episode.js`).
+- 5 to 8 shots, 2 to 5 seconds each, mixing wide, medium and tight close-up. Build at least four different sets for each topic, full of small props. Do not reuse the bedroom, fridge, sunrise kitchen or living room scenes: new places every episode, indoors and outdoors.
+- Every set has one strong coloured key light with shadows, a dim opposite-coloured fill, something glowing in frame, and its own colour mood. The character must stay clearly visible: raise the exposure in `F(focus, blur, exposure)` if he is too dark.
+- His pose, eyes, eyebrows and mouth change on every line, and he is always doing something with his hands or a prop. He gets visibly worse or stranger as the story goes on.
+- A counter at the top (`HUD`) that climbs with the story, turning red near the end.
+- Captions, colours and fonts come from `lib.js`. Keep faces above y 1300 of 1920. Mark 1 key word per caption in `HOT`.
+- Sound: soft beat, one effect for each action, tension drop before the last line, and a click or sting on the twist.
 
 ## Steps
-1. Pick a topic that is not in EPISODES.md, with a surprising answer that is easy to show.
+1. Pick a topic that is not in EPISODES.md.
 2. Copy `kit/` to a new folder outside the repository. Run `bash setup.sh`.
-3. Write `script.txt`, run `python3 say.py`. The "heard" line must match the script. If a word is misheard, reword it.
-4. Rewrite the shots in `episode.py`. The notes at its top say what to keep.
-5. `python3 episode.py NAME voice.wav stills` and look at the sheet closely. Fix overlaps, cropped faces, wrong order, dull shots. Repeat until it looks as good as the Moon episode.
-6. `python3 episode.py NAME voice.wav`, then make a contact sheet at 2 frames per second and look at all of it: right picture for every line, no empty or broken frames.
-7. If it is clearly worse than the Moon episode and you cannot fix it, do not post it. Say so.
+3. Write `script.txt`, run `python3 say.py`. "heard" must match the script. Reword anything misheard.
+4. Write the new sets and shots in `episode.js`. Keep `lib.js`, `guy.js`, `film.py` and `say.py`. Extend `guy.js` only by adding options.
+5. `python3 film.py voice stills`, look at `voice_s.jpg` closely, fix, repeat. Expect three or more rounds. Check: is he visible, is each line shown, does each shot look different, is anything cropped, floating or covered?
+6. Rewrite the effects in `sound.py`.
+7. `nohup bash render.sh NAME > r.log 2>&1 &`, wait for DONE (about 10 minutes), then look at all of `sheet.jpg`.
+8. Put it next to a contact sheet of `what-if-you-stopped-sleeping.mp4`. If it is clearly worse and you cannot fix it, do not post it. Say so.

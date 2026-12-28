@@ -1,7 +1,7 @@
 # Finished videos waiting to be posted (oldest first)
 Post the first one instead of making a new video, then move its line to EPISODES.md.
 
-- what-if-the-moon-vanished.mp4
-  - Title: What If the Moon Vanished Tonight?
-  - Description: Every night would be as dark as the darkest night you've ever seen, and the tides would shrink to about a third of their size. Give it a few million years and the Earth itself could start to wobble. Would you miss it?
-  - Tags: what if, what if the moon disappeared, moon, tides, space, astronomy, science facts, earth, night sky
+- what-if-you-stopped-sleeping.mp4
+  - Title: What If You Just Stopped Sleeping?
+  - Description: Day one feels amazing. By sunrise your brain is working like you're over the legal limit to drive. By day three there's a guy standing in the corner. How long have you ever stayed up?
+  - Tags: what if, what if you stopped sleeping, sleep deprivation, no sleep, sleep facts, brain, science facts, animation, funny
