@@ -1,3 +1,5 @@
+# The narrator. Keep this voice for every episode unless the user picks another.
+VOICE='af_heart'
 # Narration lines, and the pause in seconds before each line
 S=["The Earth stops spinning. You don't.","At the equator, you fly east at a thousand miles an hour.",
 "So do the cars, the houses, and the entire ocean.","Even the air keeps going. That's wind faster than sound.",

@@ -1,6 +1,5 @@
 import soundfile as sf,numpy as np
-V='am_fenrir'
-from script import S,gap
+from script import S,gap,VOICE as V
 t=0;ST=[];EN=[];W=[];A=[]
 for i,s in enumerate(S):
     a,sr=sf.read(f'{V}_{i}.wav');e=np.where(abs(a)>.02)[0];a=a[max(0,e[0]-300):e[-1]+1500]

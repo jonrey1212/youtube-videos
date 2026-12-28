@@ -1,4 +1,9 @@
 from draw import *
+from stick import *
+def hero(c,x,y,s=1,rot=0,t=0,wind=1,fear=1,reach=0,look=(0,0),up=1):
+    """This episode was first drawn with another character; this maps it to the stick figure."""
+    pose='fall' if wind>.3 else 'panic' if fear>.7 else 'shrug' if fear>.5 else 'stand'
+    stick(c,x,y+18*s,s*1.05,pose,'shocked' if fear>.7 else 'scared' if fear>.45 else 'happy',t,rot=rot,look=look,wind=wind*.9 if wind>.3 else 0)
 def grad(c,A,B,y0=0,y1=HH):
     g=C.LinearGradient(0,y0,0,y1);g.add_color_stop_rgb(0,*A);g.add_color_stop_rgb(1,*B);c.set_source(g);c.rectangle(0,y0,WW,y1-y0);c.fill()
 def blob(c,x,y,r,seed,n=11,sq=1):

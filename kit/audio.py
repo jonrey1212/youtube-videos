@@ -5,8 +5,8 @@ sr=48000;n=int(DUR*sr);T=np.arange(n)/sr;R=np.random.default_rng(1)
 from scipy.signal import resample_poly
 vo=np.zeros(n)
 for s,a in zip(ST,A):
-    a=resample_poly(a,2,1);a=a/np.sqrt(np.mean(a[abs(a)>.02]**2))*.15;i=int(s*sr);vo[i:i+len(a)]+=a[:n-i]
-vo=np.tanh(vo*1.4)/1.25
+    a=resample_poly(a,2,1);i=int(s*sr);vo[i:i+len(a)]+=a[:n-i]
+# voice.py already cleans and levels the voice: never distort it here
 bp=lambda x,a,b:sosfilt(butter(2,[a,b],'band',fs=sr,output='sos'),x)
 sfx=np.zeros(n);mus=np.zeros(n)
 def add(b,t,x,g=1):
@@ -51,8 +51,8 @@ def pad(t0,t1,fs,g):
     mus[m]+=g*e*sum(np.sin(2*np.pi*f*t+.6*np.sin(2*np.pi*.7*t+i)) for i,f in enumerate(fs))
 pad(ST[4],ST[5],(220,329.6,493.9,659.3),.05);pad(ST[7],END0,(174.6,261.6,392,523.3),.03)
 env=np.convolve(abs(vo),np.ones(4800)/4800,'same');duck=1/(1+7*env)
-mix=vo+sfx*.62*(.55+.45*duck)+mus*.8*duck
-mix=np.tanh(mix*1.05);mix/=max(1,abs(mix).max()/.92)
+mix=vo+sfx*.45*(.55+.45*duck)+mus*.6*duck
+mix*=.89/max(.89,abs(mix).max())
 f=int(.008*sr);mix[:f]*=np.linspace(0,1,f);mix[-f:]*=np.linspace(1,0,f)
 sf.write('mix.wav',np.stack([mix,mix],1),sr)
-r=lambda x:20*np.log10(np.sqrt(np.mean(x**2))+1e-9);print('voice',r(vo),'sfx+mus',r(sfx*.62*duck+mus*.8*duck))
+r=lambda x:20*np.log10(np.sqrt(np.mean(x**2))+1e-9);print('voice',r(vo),'sfx+mus',r(sfx*.45*duck+mus*.6*duck))
