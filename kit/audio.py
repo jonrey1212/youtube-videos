@@ -7,6 +7,12 @@ vo=np.zeros(n)
 for s,a in zip(ST,A):
     a=resample_poly(a,2,1);i=int(s*sr);vo[i:i+len(a)]+=a[:n-i]
 # voice.py already cleans and levels the voice: never distort it here
+from script import BREATHS,gap
+if BREATHS:
+    from voice import breath
+    for q,(s0,g) in enumerate(zip(ST,gap)):
+        if q and g>=.3:
+            b=resample_poly(breath(24000,q,min(.32,g-.02)),2,1);i=int((s0-.01)*sr)-len(b);vo[i:i+len(b)]+=b
 bp=lambda x,a,b:sosfilt(butter(2,[a,b],'band',fs=sr,output='sos'),x)
 sfx=np.zeros(n);mus=np.zeros(n)
 def add(b,t,x,g=1):
