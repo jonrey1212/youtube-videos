@@ -39,3 +39,15 @@ The user found the old computer voice robotic, so he recorded this narrator hims
 On 29 December 2026 the user asked for a motivational video, saw "What If This Is It?" (now in `old/`) and called it mid. He is making his own in Higgsfield.
 - The daily video is always a regular educational "What If" one, as described above. Never make or post a motivational one unless he asks for it.
 - When he does ask, model it on the video he made himself, if he was happy with it. If it isn't in this repository or on his channels, ask him for it first. Do not reuse the rejected draft.
+
+## Long videos and their clips (the user asked for this on 29 December 2026)
+He wants the channel run the way the biggest YouTube channels are run: one clear promise per video, stakes and a running score, no dead seconds, and every long video cut into Shorts for all three platforms. Borrow the method only. Never use another creator's name, face, voice, branding or titles.
+What the numbers said on 29 December 2026: 7 subscribers. The educational "What If" videos get about 1,200 to 1,750 views each on YouTube and Instagram, against about 150 to 800 for most older posts. Nobody comments. The sleep video did best on TikTok (763 views, 78 likes).
+- Order of work for each long video: title and thumbnail idea, script, recordings, build, publish, clips.
+- Scripts live in `long/N-name/`, one text file per chapter. Each chapter opens with its own hook and ends on its own joke, so it also works as a Short of 25 to 40 seconds. PLAN.md holds title, thumbnail, facts and status.
+- Only the user's narrator is used. He records each chapter as its own file. Never use the computer voice.
+- Build each chapter once, then render it twice: 1920x1080 for the long video and 1080x1920 for the clip. `kit/lib.js` is fixed at 9:16, so add a landscape size option and frame each shot for both. Same quality bar as the Shorts.
+- Render chapters over several daily runs and commit each finished one with a line in PLAN.md (under 40 MB per clip, under 95 MB for the long file).
+- Make sure the first 5 seconds state the promise. Show the leaderboard after each planet or step.
+- Publish the long video in place of that day's YouTube Short, then post one clip a day on all three platforms, best one first. Point the clip descriptions on YouTube to the long video.
+- While one long video is being built, daily Shorts keep going from `voices/`. When its clips start, write the next long script and send it to the user in one message to record.
