@@ -2,6 +2,7 @@
 episode's cuts: rewrite the music mood and every effect for a new topic."""
 import sys,json,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,sosfiltfilt,resample_poly
+from scipy.ndimage import minimum_filter1d
 N=sys.argv[1];I=json.load(open(N+'_info.json'));c=I['cuts'];sr=48000;n=int(I['DUR']*sr);a,s0=sf.read(N+'.wav');a=resample_poly(a,sr,s0);R=np.random.default_rng(4);tt=np.arange(n)/sr
 bp=lambda y,l,h:sosfilt(butter(2,[l,h],'band',fs=sr,output='sos'),y);v=np.zeros(n);a=sosfiltfilt(butter(2,70,'high',fs=sr,output='sos'),a);a=a/np.sqrt(np.mean(a[abs(a)>.02]**2))*.15;i=int(.12*sr);v[i:i+len(a)]=a[:n-i];fx=np.zeros(n);m=np.zeros(n)
 def add(b,t,y,g=1):
@@ -33,4 +34,4 @@ for k,t in enumerate(np.arange(c['tA'],c['tC']-.1,.8)):
 add(fx,c['tC'],click(),.8);add(fx,c['tC']+.02,click(),.4)
 for k,f in enumerate((196,185,174.6)):add(fx,c['tC']+.62+k*.22,tone(f,.45,5,(1,.7,.5,.3,.2)),.075)
 for x in(c['t1'],c['tS'],c['t2']):add(fx,x-.15,wh(.3),.12)
-en=np.convolve(np.abs(v),np.ones(6000)/6000,'same');dk=1/(1+6*en);y=v+m*dk*.8+fx*(.45+.55*dk)*.85;y*=1.35;y=np.where(abs(y)>.7,np.sign(y)*(.7+.2*np.tanh((abs(y)-.7)/.2)),y);f=int(.05*sr);y[-f:]*=np.linspace(1,0,f);sf.write(N+'_mix.wav',np.stack([y,y],1),sr)
+en=np.convolve(np.abs(v),np.ones(6000)/6000,'same');dk=1/(1+6*en);y=v+m*dk*.8+fx*(.45+.55*dk)*.85;y*=1.35;k=int(sr*.006)|1;g=minimum_filter1d(np.minimum(1,.84/np.maximum(1e-9,abs(y))),k);w=np.hanning(k+2)[1:-1];y=y*np.convolve(np.pad(g,k//2,'edge'),w/w.sum(),'valid');f=int(.05*sr);y[-f:]*=np.linspace(1,0,f);sf.write(N+'_mix.wav',np.stack([y,y],1),sr)

@@ -2,12 +2,16 @@
 
 On 28 December 2026 the user rejected three styles, then said this one is "literally exactly what I want": `what-if-you-stopped-sleeping.mp4`, made with `kit/`. Match it. Everything in `old/`, and the Moon video, was rejected: do not use them.
 
-## Voice (same approved speaker and pace, made clearer on 28 December 2026)
-The user liked the voice but heard a robotic muffle. `kit/say.py` no longer stretches the pitch, and `kit/clear.py` removes the boxiness and stops loud syllables clipping. Use both as they are, unless the user says the new sound is worse. One take of the whole script. Never record line by line, slow it down, or add breaths or pauses.
+## Voice: the narrator the user chose (28 December 2026)
+The user found the old computer voice robotic, so he recorded this narrator himself (Higgsfield, Eleven v4). `voices/` holds one finished recording and its script for each coming video.
+- Make the first one, in number order, that is not in EPISODES.md or already posted. Its topic and words are fixed, and its facts were checked on 28 December 2026.
+- Copy its .txt to `script.txt`, then run `python3 say.py PATH/TO/voices/NAME.wav`. This only works out the timing. Never change the pitch or speed, clean it, cut words out of it, or copy the voice with another tool.
+- When two or fewer unused recordings are left, tell the user, and give him about 7 new fact-checked scripts in one block to record the same way.
+- If none are left, `python3 say.py` still makes the old computer voice. The user dislikes it, so do not post a video with it: tell him new recordings are needed.
 
 ## Script: this is what makes it work
 - Second person, present tense, deadpan. "You feel amazing. It's four in the morning and you're deep cleaning the fridge."
-- Short, plain sentences that sound spoken. 60 to 80 words, 22 to 30 seconds. Open with "What if you..." or "What if ..." in one line.
+- Short, plain sentences that sound spoken. 60 to 85 words, 22 to 33 seconds. Open with "What if you..." or "What if ..." in one line.
 - It is a little story that gets worse in clear steps (day one, day two / one minute, one hour / ten feet, a mile), not a list of facts. One or two real, surprising facts sit inside it, checked against two good sources.
 - Everyday, relatable detail beats big words. At least two jokes. The last line is a dry twist that changes what we just saw ("Because he's a coat.").
 - No swearing, gore, sexual content, real people, brands or known characters. Nothing that encourages copying something dangerous.
@@ -22,9 +26,9 @@ The user liked the voice but heard a robotic muffle. `kit/say.py` no longer stre
 - Sound: soft beat, one effect for each action, tension drop before the last line, and a click or sting on the twist.
 
 ## Steps
-1. Pick a topic that is not in EPISODES.md.
+1. Take the next recording from `voices/` (see Voice).
 2. Copy `kit/` to a new folder outside the repository. Run `bash setup.sh`.
-3. Write `script.txt`, run `python3 say.py`. "heard" must match the script. Reword anything misheard.
+3. Copy the recording's .txt to `script.txt`, run `python3 say.py PATH/TO/voices/NAME.wav`. "heard" must match the script, apart from numbers written as digits.
 4. Write the new sets and shots in `episode.js`. Keep `lib.js`, `guy.js`, `film.py` and `say.py`. Extend `guy.js` only by adding options.
 5. `python3 film.py voice stills`, look at `voice_s.jpg` closely, fix, repeat. Expect three or more rounds. Check: is he visible, is each line shown, does each shot look different, is anything cropped, floating or covered?
 6. Rewrite the effects in `sound.py`.
