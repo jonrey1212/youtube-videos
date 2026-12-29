@@ -2,8 +2,8 @@
 
 On 28 December 2026 the user rejected three styles, then said this one is "literally exactly what I want": `what-if-you-stopped-sleeping.mp4`, made with `kit/`. Match it. Everything in `old/`, and the Moon video, was rejected: do not use them.
 
-## Voice (approved, change nothing)
-`kit/say.py` as it is. One take of the whole script. Never record line by line, slow it down, or add breaths or pauses.
+## Voice (same approved speaker and pace, made clearer on 28 December 2026)
+The user liked the voice but heard a robotic muffle. `kit/say.py` no longer stretches the pitch, and `kit/clear.py` removes the boxiness and stops loud syllables clipping. Use both as they are, unless the user says the new sound is worse. One take of the whole script. Never record line by line, slow it down, or add breaths or pauses.
 
 ## Script: this is what makes it work
 - Second person, present tense, deadpan. "You feel amazing. It's four in the morning and you're deep cleaning the fridge."
