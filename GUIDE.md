@@ -1,6 +1,6 @@
 # How to make one "What If" Short
 
-On 28 December 2026 the user rejected three styles, then said this one is "literally exactly what I want": `what-if-you-stopped-sleeping.mp4`, made with `kit/`. Match it. Everything in `old/`, and the Moon video, was rejected: do not use them.
+On 28 December 2026 the user rejected three styles, then said this one is "literally exactly what I want": `what-if-you-stopped-sleeping.mp4`, made with `kit/`. Match it. `examples/what-if-you-sank-to-the-bottom-of-the-ocean/` is a second pattern, with outdoor and underwater sets and the current narrator. Everything in `old/`, and the Moon video, was rejected: do not use them.
 
 ## Voice: the narrator the user chose (28 December 2026)
 The user found the old computer voice robotic, so he recorded this narrator himself (Higgsfield, Eleven v4). `voices/` holds one finished recording and its script for each coming video.
