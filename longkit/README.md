@@ -1,0 +1,10 @@
+# Long video kit (first used for long/1-every-planet, 29 December 2026)
+Same look as `kit/`, but one file per chapter, 1920x1080 at 24 fps, and a tall 1080x1920 version of the same scenes for clips.
+1. Work in a folder outside the repository. Copy `longkit/`, run `kit/setup.sh` there (three.js, speech checker), and download the voice:
+   `cd ~/vm && curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2 | tar xj`
+   `pip install --break-system-packages phonemizer-fork espeakng-loader`
+2. One script per chapter: `0-intro.txt`, `1-name.txt` ... Run `python3 lex.py '?-*.txt'`, then `cat ~/vm/kokoro-multi-lang-v1_0/lexicon-us-en.txt extra.txt > lex_all.txt`, then `python3 mkvoice.py 0-intro 1-name ...`. Read every HEARD line: it must match the script. Years are spelled out inside mkvoice.py; add new ones there.
+3. One scene file per chapter: `c0.js`, `c1.js` ... (see long/1-every-planet). `python3 film.py NAME stills [times] [tall]` gives test frames. Delete old sheets first so you never judge a stale one.
+4. `python3 sound.py NAME` needs a mood line and effects for each chapter number. `9-board` is the scoreboard: 2.4 seconds per entry, cut between chapters.
+5. Render: `nohup bash q.sh 0 > q0.log 2>&1 &` and the same with 1. About 5 minutes per 28-second chapter. Keep the turn active while it runs.
+6. Join each chapter with `join.sh`, cut in the scoreboard pieces, export HEVC or AV1 under 95 MB.
