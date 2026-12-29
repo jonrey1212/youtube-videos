@@ -34,3 +34,8 @@ The user found the old computer voice robotic, so he recorded this narrator hims
 6. Rewrite the effects in `sound.py`.
 7. `nohup bash render.sh NAME > r.log 2>&1 &`, wait for DONE (about 10 minutes), then look at all of `sheet.jpg`.
 8. Put it next to a contact sheet of `what-if-you-stopped-sleeping.mp4`. If it is clearly worse and you cannot fix it, do not post it. Say so.
+
+## Motivational videos: only when the user asks
+On 29 December 2026 the user asked for a motivational video, saw "What If This Is It?" (now in `old/`) and called it mid. He is making his own in Higgsfield.
+- The daily video is always a regular educational "What If" one, as described above. Never make or post a motivational one unless he asks for it.
+- When he does ask, model it on the video he made himself, if he was happy with it. If it isn't in this repository or on his channels, ask him for it first. Do not reuse the rejected draft.
