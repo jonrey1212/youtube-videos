@@ -42,7 +42,7 @@ On 29 December 2026 the user asked for a motivational video, saw "What If This I
 
 ## The user has handed over (29 December 2026, evening)
 He said he will no longer be involved, and does not want to be asked anything. The one thing he does is record the long narrations. Decide, act, and report results in a short message. Still never spend money.
-- Voice for long videos (changed by the user later on 29 December): he does not like the free voice. He records long scripts himself with his Higgsfield narrator, one paste per video, up to 10,000 characters. Five scripts are ready in long/2 to long/6. Only build a long video whose recording is in its folder. The planets video keeps the free voice for now.
+- Voice for long videos (changed by the user later on 29 December): he does not like the free voice. He records long scripts himself with his Higgsfield narrator, one paste per video, up to 10,000 characters. Five scripts are ready in long/2 to long/6. Only build a long video whose recording is in its folder. The planets video was rebuilt with his narrator the same evening.
 - Voice for Shorts: the recordings in `voices/` first, then clips of long videos. The free Kokoro voice in `longkit/` is the last resort, only so that a day is not missed. Never go back to the old computer voice in `kit/say.py`.
 - Never miss a day. If a new video is not good enough in time, post the next clip of a long video instead.
 
@@ -70,3 +70,7 @@ Run the channel the way the biggest channels are run: one clear promise, stakes 
 - Description, keywords and country now match the What If videos. The old text was about choosing realities and pills. The page promises a new What If every day and a longer one every Sunday: keep that promise.
 - Every new video goes into the playlist "What If? Every Episode" (PLJtFNMX7Il8U), through the Zapier YouTube API request (POST playlistItems).
 - After each upload, post one comment from the channel that gives people an easy choice to argue about. Reply to real comments, short and dry, in the voice of the videos. Never argue, never beg for subscribers, never post on other channels.
+
+## When the user sends a long recording
+- It may arrive as one file that also reads headings or instructions aloud. `longkit/align.py` finds every word and `longkit/cut.py` cuts the chapters out without changing the voice. Check that every script word is there before building.
+- The scenes are timed to spoken words, so a new recording of the same script only needs re-timing and a new render.

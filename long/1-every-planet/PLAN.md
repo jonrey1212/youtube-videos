@@ -18,10 +18,10 @@ Status: PUBLISHED. Only the clips are left.
 - Under one second on Venus and the four giants, about 80 years on Earth: discovery.com/science/how-long-survive-on-every-planet
 
 ## Published
-29 December 2026: https://www.youtube.com/watch?v=XdgoKBUV99Y "How Long Would You Last on Every Planet?" 4:38, Kokoro voice, thumbnail set. In the playlist "What If? Every Episode" (PLJtFNMX7Il8U).
+29 December 2026: https://www.youtube.com/watch?v=9Ga4y3RZsMc "How Long Would You Last on Every Planet?" 5:15, the user's Higgsfield narrator (voice.mp3), thumbnail set. The first version with the free voice (XdgoKBUV99Y) was set to private the same evening. Never post it or link to it. In the playlist "What If? Every Episode" (PLJtFNMX7Il8U).
 
-## Clips, in posting order (files in clips/, 1080x1920). Tick when posted on all three.
-Put this line in every YouTube clip description: Full video: How Long Would You Last on Every Planet? https://www.youtube.com/watch?v=XdgoKBUV99Y
+## Clips, in posting order (files in clips/, 1080x1920, with the user's narrator). Tick when posted on all three.
+Put this line in every YouTube clip description: Full video: How Long Would You Last on Every Planet? https://www.youtube.com/watch?v=9Ga4y3RZsMc
 Tags for all: what if, planets, space facts, solar system, science, animation, funny, plus the planet.
 - [ ] 6-uranus.mp4 | What If You Went to Uranus? | In 2018, scientists confirmed what this planet smells like. It's in a real journal. You'd freeze before you noticed, which is the good news. Would you still go?
 - [ ] 5-saturn.mp4 | What If You Sat on Saturn's Rings? | They look solid. They're not. You find a nice rock, open your chair, and make one bad decision. Would you have thrown the sandwich?
