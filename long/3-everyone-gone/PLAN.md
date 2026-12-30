@@ -1,5 +1,5 @@
 # What If Everyone Disappeared Except You?
-Status: ON HOLD. The user wants Shorts only since 30 December 2026. Do not record it. The checked facts may be used for new Shorts scripts.
+Status: script finished and independently fact-checked on 29 December 2026. Not recorded yet: make the recording as hf/README.md says when the video before it is nearly built.
 - Length: about 10 minutes, one recording of the whole script.txt.
 - Thumbnail idea: him tiny on an empty highway under the Milky Way, dog beside him, text DAY 1.
 - Running counter: Time since everyone left.

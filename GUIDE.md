@@ -95,9 +95,7 @@ He connected Higgsfield, so every "waiting for his recording" above is out of da
 - The network does not matter for videos made from `voices/1..7`: those recordings are in the repository.
 - Finished: 12 Shorts narrations (voices/batch-2) and the whole of long/2-outrun. Long scripts 3 to 6 are recorded one at a time, when the one before is nearly built, so credits are not spent early.
 
-## Shorts only (30 December 2026, newest rule)
-The user decided on 30 December that he does not want more long videos: Shorts only, two a day. This replaces every plan for new long videos in this file and in the PLAN.md files. The planets video stays up and its clips are still posted. Do not build, record or publish long videos unless he asks again.
-- long/2-outrun is already recorded. Its chapters are used as Shorts: each race stands alone (snail, sloth, chicken, mamba, T. rex, elephant, hippo, house cat, bear, ostrich, cheetah, pronghorn, man against horse). Only one or two a week, never two in a row, each with its own title ("Can You Outrun a Hippo?"). The T. rex one not within a week of voices/4-trex.
-- Order of work: voices/2 to 7, voices/batch-2, then these, mixed by what STATS.md shows.
-- The channel page still promises a longer video every Sunday: change that line (Night Build does it).
-- Money: without long videos the way to ad money is Shorts views (10 million in 90 days) instead of watch hours. That is harder. Say so if he asks.
+## Long videos continue (30 December 2026)
+The user confirmed that he wants long videos on this channel: one a week, next to two Shorts a day. A "Shorts only" change made that day was a mistake and has been undone. Do not drop long videos unless he says so himself.
+- This repository and these channels are only for the What If videos. Nothing from his other businesses or projects belongs here.
+- If PLAN.md or READY.md gives a Higgsfield link (cloudfront.net) for a finished video or clip, that is the public link for Buffer and Zapier. Use it instead of a raw GitHub link.

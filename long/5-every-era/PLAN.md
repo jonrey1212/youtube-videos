@@ -1,5 +1,5 @@
 # What If You Spent One Day in Every Age of History?
-Status: ON HOLD. The user wants Shorts only since 30 December 2026. Do not record it. The checked facts may be used for new Shorts scripts.
+Status: script finished and independently fact-checked on 29 December 2026. Not recorded yet: make the recording as hf/README.md says when the video before it is nearly built.
 - Length: about 10 minutes, one recording of the whole script.txt.
 - Thumbnail idea: him holding up a one-star card in front of a six-mile asteroid.
 - Running counter: Star rating after every stop.
