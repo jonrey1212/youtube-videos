@@ -1,0 +1,2 @@
+n=$1; D=$(python3 -c "import json;print(json.load(open('${n}_info.json'))['DUR'])"); K=$(python3 -c "print(int(34*8000/$D-200))"); printf "file ${n}t_0.mp4\nfile ${n}t_1.mp4\n" > jt_$n.txt
+ffmpeg -y -loglevel error -f concat -i jt_$n.txt -i ${n}_mix.wav -map 0:v -map 1:a -vf hqdn3d=1:1:2:2 -c:v libx264 -preset veryfast -b:v ${K}k -maxrate 14000k -bufsize 20000k -pix_fmt yuv420p -r 24 -c:a aac -b:a 192k -movflags +faststart clip_$n.mp4; ls -la clip_$n.mp4
