@@ -94,3 +94,10 @@ The Zapier plan is a trial that ends on 11 January 2027. After that it is the fr
 He connected Higgsfield, so every "waiting for his recording" above is out of date: hf/README.md says how to make the narration with his narrator and how to finish a video there. Same narrator, same settings, nothing else. The free Kokoro voice is retired.
 - The network does not matter for videos made from `voices/1..7`: those recordings are in the repository.
 - Finished: 12 Shorts narrations (voices/batch-2) and the whole of long/2-outrun. Long scripts 3 to 6 are recorded one at a time, when the one before is nearly built, so credits are not spent early.
+
+## Shorts only (30 December 2026, newest rule)
+The user decided on 30 December that he does not want more long videos: Shorts only, two a day. This replaces every plan for new long videos in this file and in the PLAN.md files. The planets video stays up and its clips are still posted. Do not build, record or publish long videos unless he asks again.
+- long/2-outrun is already recorded. Its chapters are used as Shorts: each race stands alone (snail, sloth, chicken, mamba, T. rex, elephant, hippo, house cat, bear, ostrich, cheetah, pronghorn, man against horse). Only one or two a week, never two in a row, each with its own title ("Can You Outrun a Hippo?"). The T. rex one not within a week of voices/4-trex.
+- Order of work: voices/2 to 7, voices/batch-2, then these, mixed by what STATS.md shows.
+- The channel page still promises a longer video every Sunday: change that line (Night Build does it).
+- Money: without long videos the way to ad money is Shorts views (10 million in 90 days) instead of watch hours. That is harder. Say so if he asks.

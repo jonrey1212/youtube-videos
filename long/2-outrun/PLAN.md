@@ -1,5 +1,5 @@
 # Can You Outrun Every Animal on Earth?
-Status: RECORDED on 30 December 2026 (10:43, his narrator, every word checked). timing.json and chapters.json are here; hf/README.md says how to build. Chapters built: none yet. Aim: publish Sunday 3 January 2027 if every chapter is good; otherwise Wednesday 6 January.
+Status: RECORDED (30 December 2026). NOT TO BE BUILT AS A LONG VIDEO: the user wants Shorts only. The chapters are used as separate Shorts, see the last section of GUIDE.md. hf/split.py cuts them. Used so far: none.
 - Length: about 10 minutes, one recording of the whole script.txt.
 - Thumbnail idea: his face mid-scream, a hippo in the air behind him, text 19 MPH.
 - Running counter: Wins and losses after every race.
