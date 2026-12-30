@@ -38,9 +38,9 @@ wind=lambda l,h,r=.4:bp(ns(D+.1)[:n],l,h)*(.6+.4*np.sin(2*np.pi*r*tt)*np.sin(2*n
 K=N;NUM=int(N.split('-')[0]);g=lambda k:c[k]
 # running beat. beat length, chords (bass, notes), drums. It gets faster with every race.
 CS=[[(45,(57,60,64)),(41,(57,60,65)),(48,(55,60,64)),(43,(55,59,62))],[(48,(55,60,64)),(45,(57,60,64)),(41,(57,60,65)),(43,(55,59,62))],[(43,(55,59,62)),(40,(55,59,64)),(48,(55,60,64)),(50,(57,62,66))],[(38,(57,62,65)),(46,(58,62,65)),(41,(57,60,65)),(45,(57,61,64))]]
-MOOD={'0-intro':(.42,CS[0],1),'1-snail':(.56,CS[1],1),'2-sloth':(.62,CS[2],1)}
+MOOD={'0-intro':(.42,CS[0],1),'1-snail':(.56,CS[1],1),'2-sloth':(.62,CS[2],1),'3-chicken':(.40,CS[0],1)}
 b,CH,dr=MOOD.get(K,(max(.38,.54-.012*NUM),CS[NUM%4],1))
-STOP={'0-intro':[(c.get('t4b',99),c.get('t5',99)),(c.get('t9',99),c.get('tGo',99))],'1-snail':[(c.get('t3',99),c.get('t4',99)),(c.get('t9',99),99)],'2-sloth':[(c.get('t5',99),c.get('t6',99)),(c.get('t8',99),99)]}.get(K,[])
+STOP={'0-intro':[(c.get('t4b',99),c.get('t5',99)),(c.get('t9',99),c.get('tGo',99))],'1-snail':[(c.get('t3',99),c.get('t4',99)),(c.get('t9',99),99)],'2-sloth':[(c.get('t5',99),c.get('t6',99)),(c.get('t8',99),99)],'3-chicken':[(c.get('tL',99),c.get('t1',99)),(c.get('t6',99),99)]}.get(K,[])
 quiet=lambda t:any(x<=t<y for x,y in STOP)
 k=0
 while k*b/2<D-.2:
@@ -110,6 +110,23 @@ if K=='2-sloth':
     steps(g('t7')+.05,g('tN')-.1,.24,.16);add(fx,g('tN')+.1,ding(84),.07);add(fx,g('tN')+.22,ding(91),.05)
     for t in np.arange(g('t8')+.1,D-.2,.5):add(fx,t,click(),.22)
     add(wet,g('t8')+1.05,bell(72,1.4),.05)
+def cluck(f=520,d=.10):return slide(f,f*1.35,d,(1,.7,.45,.3))
+if K=='3-chicken':
+    add(fx,.35,ding(79),.05)
+    for t in(.9,1.05,1.2):add(fx,t,cluck(),.05)
+    for z in range(6):add(fx,g('tC')+.1+z*.13,slide(330-z*8,250,.09,(1,.6,.4,.2)),.05)
+    add(fx,g('tL'),boom(),.30);add(fx,g('tL')+.12,cluck(300,.3),.07)
+    steps(g('t1')+.05,g('t2'),.095,.13);add(fx,g('t1')+1.85,ding(84),.06);cutw('t1','t2','t3')
+    steps(g('t2'),g('t3')-.1,.29,.15);steps(g('t2')+.1,g('t3')-.1,.10,.10);add(fx,g('t2')+1.1,slide(700,300,.4),.05)
+    steps(g('t3'),g('t4'),.21,.22);steps(g('t3'),g('t5'),.095,.10);fx+=wind(500,2600,1.1)*.035*env(g('t3'),g('t5'))
+    add(fx,g('tD')+.1,cluck(600),.07);add(fx,g('tD')+.25,cluck(640),.07);add(fx,g('tD')+.8,slide(500,260,.45,(1,.5)),.05)
+    add(fx,g('t4')+.1,slide(240,900,1.3,(1,.4)),.05);steps(g('t4'),g('tP'),.125,.22);steps(g('tP'),g('t5'),.115,.26);add(fx,g('tP')+.1,wh(.4),.25)
+    horn(g('t5')+.1,(60,64,67,72),.6,.035);add(fx,g('t5')+.14,ding(91),.05)
+    # western stare-down
+    fx+=wind(250,1100,.5)*.075*env(g('t6'),D,.3);add(fx,g('t6'),boom(),.30)
+    for z,(k_,d) in enumerate(((76,0),(81,.16),(76,.32),(81,.48),(76,.64))):add(wet,g('t6')+.15+d,slide(M(k_),M(k_)*1.01,.17 if z<4 else .7,(1,.12)),.05)
+    for z,(k_,d) in enumerate(((72,0),(74,.28),(69,.56))):add(wet,g('t7')+.1+d,slide(M(k_),M(k_)*1.005,.3 if z<2 else .8,(1,.12)),.05)
+    add(dry,g('t7'),pluck(40,1.6,.6,2),.22);add(fx,g('t7')+1.28,click(),.5)
 ir=R.standard_normal(int(1.8*sr))*np.exp(-np.arange(int(1.8*sr))/sr*3.4);ir=bp(ir,200,6500);ir/=np.sqrt(np.sum(ir**2));ir2=np.roll(ir,311)*R.choice([-1,1],len(ir))
 en=np.convolve(np.abs(v),np.ones(6000)/6000,'same');dk=1/(1+5.5*en);out=[v+((wet*.8+fftconvolve(wet,x)[:n]*.4)*1.25+dry)*dk*.85+fx*(.45+.55*dk)*.85 for x in(ir,ir2)]
 y=np.stack(out,1)*1.3;k=int(sr*.006)|1;gg=minimum_filter1d(np.minimum(1,.84/np.maximum(1e-9,abs(y).max(1))),k);w=np.hanning(k+2)[1:-1];y*=np.convolve(np.pad(gg,k//2,'edge'),w/w.sum(),'valid')[:,None];f=int(.06*sr);y[-f:]*=np.linspace(1,0,f)[:,None];y[:480]*=np.linspace(0,1,480)[:,None];sf.write(N+'_mix.wav',y,sr);print(N,'dur',round(D,2),'rms',round(20*np.log10(np.sqrt(np.mean(y**2))),1),'voice',round(20*np.log10(1e-9+1.3*np.sqrt(np.mean(v**2))),1),'lim',round(gg.min(),2))

@@ -27,11 +27,11 @@ Set up a folder outside the repository: `longkit/lib.js guy.js kit2.js` plus eve
 - He wears jeans (`pants:'#4a78b8'`) all the way through; the headband is only for the stadium.
 - Counter: 1-0 after the snail, 2-0 after the sloth, 5-0 after the T. rex. The cat is a tie: neither number moves.
 - `ph('...')` drops hyphens: "three-toed" is `threetoed`.
-- New sets so far: stadium at dusk (intro), English village lane, pub and portrait room (snail), rainforest (sloth). Do not use them again, except the stadium for chapters 13 and 16.
+- New sets so far: stadium at dusk (intro), English village lane, pub and portrait room (snail), rainforest (sloth), farm and western sunset (chicken). Do not use them again, except the stadium for chapters 13 and 16.
 - [x] 0-intro
 - [x] 1-snail
 - [x] 2-sloth
-- [ ] 3-chicken
+- [x] 3-chicken
 - [ ] 4-mamba
 - [ ] 5-trex
 - [ ] 6-elephant
