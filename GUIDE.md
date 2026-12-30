@@ -4,7 +4,7 @@ On 28 December 2026 the user rejected three styles, then said this one is "liter
 
 ## Voice: the narrator the user chose (28 December 2026)
 The user found the old computer voice robotic, so he recorded this narrator himself (Higgsfield, Eleven v4). `voices/` holds one finished recording and its script for each coming video.
-- Make the first one, in number order, that is not in EPISODES.md or already posted. Its topic and words are fixed, and its facts were checked on 28 December 2026.
+- Make the unused one whose topic is closest to the current winners in STATS.md; without a clear winner, go in number order. `voices/batch-2/` holds 12 more scripts, waiting for his recording. Topic and words are fixed, and the facts are checked.
 - Copy its .txt to `script.txt`, then run `python3 say.py PATH/TO/voices/NAME.wav`. This only works out the timing. Never change the pitch or speed, clean it, cut words out of it, or copy the voice with another tool.
 - When two or fewer unused recordings are left, tell the user, and give him about 7 new fact-checked scripts in one block to record the same way.
 - If none are left, `python3 say.py` still makes the old computer voice. The user dislikes it, so do not post a video with it: tell him new recordings are needed.
@@ -74,3 +74,18 @@ Run the channel the way the biggest channels are run: one clear promise, stakes 
 ## When the user sends a long recording
 - It may arrive as one file that also reads headings or instructions aloud. `longkit/align.py` finds every word and `longkit/cut.py` cuts the chapters out without changing the voice. Check that every script word is there before building.
 - The scenes are timed to spoken words, so a new recording of the same script only needs re-timing and a new render.
+
+## Two Shorts a day, and following the winners (30 December 2026)
+The user asked for more videos a day at the same quality, and for winners to be studied and followed.
+- Noon: a finished clip of a long video. Evening: a new Short. Never two about the same subject on one day (the two Venus videos a week apart). Three a day only when at least 20 finished videos are in stock. Quality comes first: a weak extra video costs reach and, later, ad money.
+- STATS.md is the memory. Every noon run updates it and compares videos at the same age (24 hours, 72 hours, 7 days).
+- A winner is a video with at least three times the channel's median views at the same age on that platform, or more than 5,000 views. For every winner write down where the views came from, how many stayed past seconds 3, 5 and 12, likes and shares per view, the first line, the subject and how it ended. Compare it with a weak one before naming a reason, and say how sure the reason is.
+- Following it means: same kind of subject and same kind of opening, with a new idea, place, story and ending. Next in line is an existing recording or clip that fits; otherwise a new script for the next batch. If a long video fits, move that one up. Never the same video again with small changes: YouTube refuses ad money for that.
+- A loser is one below half the median after 72 hours. Two losers of one kind in a row: stop that kind for a month.
+- Stock: when finished clips plus unused recordings fall under 10, tell the user in the first line of the evening message, and send him the scripts that are waiting.
+
+## Zapier budget
+The Zapier plan is a trial that ends on 11 January 2027. After that it is the free plan: 100 actions a month, one per call. Never upgrade.
+- Whether a video is on YouTube: use Buffer list_posts for the YouTube channel. It also lists videos uploaded outside Buffer (via "network") with their YouTube links, at no cost. New ones can take some minutes to appear. Use the Zapier playlist read only when Buffer leaves doubt after a failed upload.
+- From 11 January 2027 use Zapier only for: two Short uploads a day, the Sunday upload and thumbnail, and two reads every Monday (one video list with views, one analytics report). No Drive copies, no playlist adding, no channel comments. That is about 80 a month.
+- If the month's actions run out: keep posting on TikTok and Instagram, and say in the first line that YouTube is stopped and why.
