@@ -1,9 +1,9 @@
 # Can You Outrun Every Animal on Earth?
-Status: script finished and independently fact-checked on 29 December 2026. WAITING FOR THE USER'S HIGGSFIELD RECORDING (voice.wav or voice.mp3 in this folder). Do not build it with another voice.
+Status: RECORDED on 30 December 2026 (10:43, his narrator, every word checked). timing.json and chapters.json are here; hf/README.md says how to build. Chapters built: none yet. Aim: publish Sunday 3 January 2027 if every chapter is good; otherwise Wednesday 6 January.
 - Length: about 10 minutes, one recording of the whole script.txt.
 - Thumbnail idea: his face mid-scream, a hippo in the air behind him, text 19 MPH.
 - Running counter: Wins and losses after every race.
-- Build it chapter by chapter with longkit/: cut the recording at the paragraph breaks without changing it, one scene file per chapter, scoreboard or counter between them. New sets for every chapter. Spread the work over several runs and commit each finished chapter.
+- Build it chapter by chapter with longkit/, one scene file per chapter, scoreboard or counter between them. New sets for every chapter. Spread the work over several runs and commit each finished chapter.
 - Each chapter should also work as a Short. Pick the best 6 to 8.
 
 ## Sources for the description

@@ -1,5 +1,5 @@
 # Shorts batch 2: 12 scripts for one recording
-Status: WAITING FOR THE USER'S RECORDING. It comes as one file, `voices/batch-2/voice.wav` or `voice.mp3`. Split it at the scripts with `longkit/align.py` and `longkit/cut.py`; check that every script word is there; never change the voice.
+Status: ALL 12 RECORDED on 30 December 2026 and checked word for word. Use N-name.json with hf/README.md. PASTE-THIS.txt is no longer needed.
 Facts checked by a separate agent on 30 December 2026. Order follows what has done best (the body and everyday life first).
 Making order and titles: 1 hiccups "What If Your Hiccups Never Stopped?" | 10 teeth "What If You Never Brushed Your Teeth Again?" | 4 sheets "What If You Never Washed Your Sheets?" | 8 suit "What If You Farted in a Spacesuit?" | 7 blink "What If You Could Never Blink Again?" | 2 quiet "What If You Sat in the Quietest Room on Earth?" | 12 black hole "What If You Fell Into a Black Hole?" | 9 memory "What If You Could Never Forget Anything?" | 5 sun "What If the Sun Switched Off Right Now?" | 3 billion "What If You Counted to a Billion?" | 6 quicksand "What If You Fell in Quicksand?" | 11 cat "What If Your Cat Was the Size of a Lion?"
 (Numbers are the paragraph's place in PASTE-THIS.txt.)

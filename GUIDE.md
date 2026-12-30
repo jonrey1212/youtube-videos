@@ -89,3 +89,8 @@ The Zapier plan is a trial that ends on 11 January 2027. After that it is the fr
 - Whether a video is on YouTube: use Buffer list_posts for the YouTube channel. It also lists videos uploaded outside Buffer (via "network") with their YouTube links, at no cost. New ones can take some minutes to appear. Use the Zapier playlist read only when Buffer leaves doubt after a failed upload.
 - From 11 January 2027 use Zapier only for: two Short uploads a day, the Sunday upload and thumbnail, and two reads every Monday (one video list with views, one analytics report). No Drive copies, no playlist adding, no channel comments. That is about 80 a month.
 - If the month's actions run out: keep posting on TikTok and Instagram, and say in the first line that YouTube is stopped and why.
+
+## Narration without the user (30 December 2026)
+He connected Higgsfield, so every "waiting for his recording" above is out of date: hf/README.md says how to make the narration with his narrator and how to finish a video there. Same narrator, same settings, nothing else. The free Kokoro voice is retired.
+- The network does not matter for videos made from `voices/1..7`: those recordings are in the repository.
+- Finished: 12 Shorts narrations (voices/batch-2) and the whole of long/2-outrun. Long scripts 3 to 6 are recorded one at a time, when the one before is nearly built, so credits are not spent early.

@@ -1,5 +1,5 @@
 # What If You Stayed in Bed for a Year?
-Status: script finished and independently fact-checked on 29 December 2026. WAITING FOR THE USER'S HIGGSFIELD RECORDING (voice.wav or voice.mp3 in this folder). Do not build it with another voice.
+Status: script finished and independently fact-checked on 29 December 2026. Not recorded yet: make the recording as hf/README.md says when the video before it is nearly built.
 - Length: about 10 minutes, one recording of the whole script.txt.
 - Thumbnail idea: his face poking out of a huge pile of pillows, tiny bird legs, text DAY 365.
 - Running counter: Days in bed.
