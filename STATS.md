@@ -8,7 +8,7 @@ Sources: TikTok and Instagram from Buffer (list_posts with includeMetrics, every
 | Stopped sleeping | 28 Dec, noon | 1,454 at 48 h (22 likes) | 808 at 34 h (87 likes) | 1,762 at 35 h | IG 16.0 s, TT 12.9 s | 30 Dec, noon |
 | Bottom of the ocean | 29 Dec, 1 PM | 1,257 at 23 h (17 likes) | 756 at 10 h (67 likes) | 229 at 11 h | IG 13.9 s, TT 10.3 s | 30 Dec, noon |
 | LONG every planet | 29 Dec, 9:46 PM | 3 at 14 h | - | - | - | 30 Dec, noon |
-| Clip: Uranus | 30 Dec, 12:14 PM | posted | posted | see EPISODES.md | - | - |
+| Clip: Uranus | 30 Dec, 12:14 PM | posted | posted | posted 12:34 PM | - | - |
 
 TikTok and Instagram ages above are the age when Buffer last refreshed them (29 Dec, about 10 to 11 PM ET), not the age at noon on 30 December. Buffer refreshes them once a day.
 
