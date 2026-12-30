@@ -99,3 +99,12 @@ He connected Higgsfield, so every "waiting for his recording" above is out of da
 The user confirmed that he wants long videos on this channel: one a week, next to two Shorts a day. A "Shorts only" change made that day was a mistake and has been undone. Do not drop long videos unless he says so himself.
 - This repository and these channels are only for the What If videos. Nothing from his other businesses or projects belongs here.
 - If PLAN.md or READY.md gives a Higgsfield link (cloudfront.net) for a finished video or clip, that is the public link for Buffer and Zapier. Use it instead of a raw GitHub link.
+
+## Making Shorts faster (learned 30 December 2026)
+Four Shorts were built in one evening. What saved time and kept the quality:
+- Every folder in `examples/` holds a finished episode.js and sound.py. Read the newest one first: it shows eight sets in one video, other characters, animals and signs.
+- If his black outlines look grey or glowing, the white of his face is overexposed. Darken only the sprite: `dim(.5,g)` (material colour), not the lights.
+- The counter covers y 143 to 263 and the captions sit at y 1400. Put signs and faces between them, and nothing important behind either.
+- `guy.js` now takes `hat`, `back`, `hairOff` and `pants`, enough to make other people out of him.
+- Test pictures cost 2 to 3 seconds each: 12 to 18 chosen moments per round, always including the first and last second of each shot. Two or three rounds are enough. A full render takes 14 to 17 minutes: write the next episode meanwhile.
+- `voices/` 2-venus and 4-trex are the last unused recordings there; after that use `voices/batch-2`.
