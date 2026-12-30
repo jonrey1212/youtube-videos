@@ -30,7 +30,7 @@ Set up a folder outside the repository: `longkit/lib.js guy.js kit2.js` plus eve
 - New sets so far: stadium at dusk (intro), English village lane, pub and portrait room (snail), rainforest (sloth). Do not use them again, except the stadium for chapters 13 and 16.
 - [x] 0-intro
 - [x] 1-snail
-- [ ] 2-sloth (scene and sound finished, render running at the end of the evening run)
+- [x] 2-sloth
 - [ ] 3-chicken
 - [ ] 4-mamba
 - [ ] 5-trex
