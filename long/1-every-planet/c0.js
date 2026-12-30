@@ -32,4 +32,4 @@ const S=[],t1=ph('the rules')-.12,t1b=ph('you get a')-.1,t2=ph('eight planets')-
  mk('jupiter',t4,t5,'#0a0610','#ffe6c8',[-.9,.3,5.4,0,0,0,38],[-.1,-.2,2.9,0,-.1,0,38]);
  mk('venus',t5,t6,'#120606','#ffd08a',[.6,.6,5.6,0,0,0,38],[.1,.0,3.3,0,0,0,38],(s,q)=>{const r=glow(s,'#ff7a2a',6.4,0,0,-1.8,.5),b=[];for(let i=0;i<5;i++)b.push(glow(s,'#ffe08a',.7,0,0,1.6,0));return t=>{r.material.opacity=.4+.15*sin(t*5);b.forEach((g,i)=>{const u=((t-t5)*1.1+i*.31)%1;g.position.set(-.8+.4*i,.5*sin(i*2.3),1.55);g.material.opacity=u<.25?1-u*4:0;g.scale.setScalar(.6+2*u)})}})}
 S.sort((x,y)=>x.a-y.a);
-start({S,HOT:['every','planet','rules','spacesuit','chair','sandwich','eight','longest','stinks','ground','killed','agent','slides'],HUD:null,cuts:{t1,t1b,t2,t3,t4,t5,t6,t7,no:ph('no spacesuit'),sl:ph('slides')}});
+start({S,HOT:['every','planet','rules','spacesuit','chair','sandwich','eight','longest','smells','ground','destroys','agent','slides'],HUD:null,cuts:{t1,t1b,t2,t3,t4,t5,t6,t7,no:ph('no spacesuit'),sl:ph('slides')}});
