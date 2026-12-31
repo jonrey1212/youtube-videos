@@ -2,3 +2,5 @@
 1-snail
 2-sloth
 3-chicken
+5-trex
+6-elephant

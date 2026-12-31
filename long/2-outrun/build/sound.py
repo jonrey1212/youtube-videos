@@ -38,9 +38,9 @@ wind=lambda l,h,r=.4:bp(ns(D+.1)[:n],l,h)*(.6+.4*np.sin(2*np.pi*r*tt)*np.sin(2*n
 K=N;NUM=int(N.split('-')[0]);g=lambda k:c[k]
 # running beat. beat length, chords (bass, notes), drums. It gets faster with every race.
 CS=[[(45,(57,60,64)),(41,(57,60,65)),(48,(55,60,64)),(43,(55,59,62))],[(48,(55,60,64)),(45,(57,60,64)),(41,(57,60,65)),(43,(55,59,62))],[(43,(55,59,62)),(40,(55,59,64)),(48,(55,60,64)),(50,(57,62,66))],[(38,(57,62,65)),(46,(58,62,65)),(41,(57,60,65)),(45,(57,61,64))]]
-MOOD={'0-intro':(.42,CS[0],1),'1-snail':(.56,CS[1],1),'2-sloth':(.62,CS[2],1),'3-chicken':(.40,CS[0],1)}
+MOOD={'0-intro':(.42,CS[0],1),'1-snail':(.56,CS[1],1),'2-sloth':(.62,CS[2],1),'3-chicken':(.40,CS[0],1),'4-mamba':(.44,CS[3],1),'5-trex':(.43,CS[0],1),'6-elephant':(.46,CS[1],1),'7-hippo':(.42,CS[2],1),'8-cat':(.50,CS[1],1)}
 b,CH,dr=MOOD.get(K,(max(.38,.54-.012*NUM),CS[NUM%4],1))
-STOP={'0-intro':[(c.get('t4b',99),c.get('t5',99)),(c.get('t9',99),c.get('tGo',99))],'1-snail':[(c.get('t3',99),c.get('t4',99)),(c.get('t9',99),99)],'2-sloth':[(c.get('t5',99),c.get('t6',99)),(c.get('t8',99),99)],'3-chicken':[(c.get('tL',99),c.get('t1',99)),(c.get('t6',99),99)]}.get(K,[])
+STOP={'0-intro':[(c.get('t4b',99),c.get('t5',99)),(c.get('t9',99),c.get('tGo',99))],'1-snail':[(c.get('t3',99),c.get('t4',99)),(c.get('t9',99),99)],'2-sloth':[(c.get('t5',99),c.get('t6',99)),(c.get('t8',99),99)],'3-chicken':[(c.get('tL',99),c.get('t1',99)),(c.get('t6',99),99)],'4-mamba':[(c.get('t3',99),c.get('t4',99)),(c.get('tS',99),c.get('t8',99)),(c.get('tP',99),99)],'5-trex':[(c.get('t1',99),c.get('t3',99)),(c.get('tB',99),c.get('t6',99)),(c.get('tH',99),99)],'6-elephant':[(c.get('t3',99),c.get('t4',99)),(c.get('t9',99),c.get('t10',99)),(c.get('tT',99),99)],'7-hippo':[(c.get('t10',99),c.get('t11',99)),(c.get('t12',99),99)],'8-cat':[(c.get('t8',99),c.get('t9',99)),(c.get('t13',99),c.get('t15',99)),(c.get('t16',99),99)]}.get(K,[])
 quiet=lambda t:any(x<=t<y for x,y in STOP)
 k=0
 while k*b/2<D-.2:
@@ -127,6 +127,104 @@ if K=='3-chicken':
     for z,(k_,d) in enumerate(((76,0),(81,.16),(76,.32),(81,.48),(76,.64))):add(wet,g('t6')+.15+d,slide(M(k_),M(k_)*1.01,.17 if z<4 else .7,(1,.12)),.05)
     for z,(k_,d) in enumerate(((72,0),(74,.28),(69,.56))):add(wet,g('t7')+.1+d,slide(M(k_),M(k_)*1.005,.3 if z<2 else .8,(1,.12)),.05)
     add(dry,g('t7'),pluck(40,1.6,.6,2),.22);add(fx,g('t7')+1.28,click(),.5)
+def hiss(d=.6):return bp(ns(d),3500,11000)*np.sin(np.pi*np.linspace(0,1,int(d*sr)))**.7
+def birds(ts,f=2600):
+    for t in ts:add(fx,t,slide(f,f*1.35,.12,(1,.4)),.02)
+def trumpet(d=.9):
+    x=q(d);f=420+260*np.minimum(1,x*6)+40*np.sin(2*np.pi*17*x);p=2*np.pi*np.cumsum(f)/sr;return lp(np.tanh(1.6*sum(np.sin(p*h)/h**.8 for h in range(1,10))),5200)*np.minimum(1,x*25)*np.minimum(1,(d-x)*5)
+def meow(f=520,d=.55):
+    x=q(d)/d;p=2*np.pi*np.cumsum(f*(1+.55*np.sin(np.pi*x**.7)))/sr;return bp(sum(np.sin(p*h)/h**.8 for h in range(1,10)),450,3600)*np.sin(np.pi*x)**.5
+def snort(d=.35):return lp(ns(d),900)*np.sin(np.pi*np.linspace(0,1,int(d*sr)))**.6*(1+.6*np.sin(2*np.pi*38*q(d)))
+def purr(x,y,a=.05):return lp(ns(D+.1)[:n],320)*(.5+.5*np.sin(2*np.pi*25*tt))*(.6+.4*np.sin(2*np.pi*.6*tt))*env(x,y,.3)*a*6
+def crunch(t,a=.5):
+    for z in range(5):add(fx,t+z*.035,bp(ns(.06),900,6500)*np.exp(-q(.06)*45),a*(1-.12*z))
+def typing(x,y,st=.055):
+    for t in np.arange(x,y,st):add(fx,t+R.random()*.02,click(),.35)
+def cheer(x,d=1.0,a=.07):
+    global fx
+    fx=fx+crowd(x,min(D,x+d),a)
+if K=='4-mamba':
+    birds((.2,.9,10.2,13.4,14.9));add(fx,.35,ding(79),.05);add(fx,g('tB')+.15,hiss(.9),.10);add(wet,g('tB')+.1,pad((38,45,50,56),1.2,900,.1),.16);cutw('t1','t4','t8')
+    add(fx,g('t1')+1.3,hiss(.8),.14);pass
+    for t in np.arange(g('t2')+.05,g('t3')-.05,.13):add(fx,t+R.random()*.08,bp(ns(.03),900,6000)*np.exp(-q(.03)*120),.12*R.random())
+    fx+=lp(ns(D+.1)[:n],500)*env(g('t2'),g('t3'),.2)*.05;add(fx,g('t2')+.5,pop(),.12)
+    steps(g('t3'),g('t4'),.10,.30);add(fx,g('t3')+.35,slide(700,260,.5,(1,.6,.3)),.05);fx+=crowd(g('t3'),g('t4'),.05)
+    fx+=wind(1500,6000,1.3)*.03*env(g('t4'),g('t6'));add(fx,g('t4')+1.6,ding(84),.06);steps(g('t5'),g('t6'),.15,.22);add(fx,g('tK')+.1,hiss(.6),.13)
+    add(fx,g('t6')+.12,ding(91),.07);add(fx,g('t6')+.24,ding(96),.05)
+    fx+=np.sin(2*np.pi*49*tt)*env(g('t7'),g('t8'),.5)*.05;add(fx,g('t7'),bp(ns(.5),200,900)*np.exp(-q(.5)*7),.12)
+    for k_ in('tO','tW'):add(fx,g(k_)+.35,boom(),.16);add(fx,g(k_)+.35,slide(300,180,.25,(1,.7,.5)),.08)
+    add(fx,g('tS')+.05,bp(ns(.08),500,2500)*np.exp(-q(.08)*40),.25);add(fx,g('tS')+.45,bp(ns(.08),500,2500)*np.exp(-q(.08)*40),.25);add(fx,g('tS')+1.05,hiss(.7),.20);add(fx,g('tS')+1.05,boom(),.35)
+    horn(g('t8')+.08,(60,64,67),.35,.03);add(fx,g('t8')+.10,ding(91),.05);steps(g('t9'),D-.1,.165,.24);fx+=lp(ns(D+.1)[:n],700)*(.5+.5*np.sin(2*np.pi*.3*tt))*env(g('t9'),D,.3)*.07
+    add(wet,g('t9'),pad((45,57,60,64),D-g('t9'),1400,.4),.10);add(fx,g('tP')+.35,ding(84),.05)
+if K=='5-trex':
+    add(fx,.35,ding(79),.05)
+    for z in range(4):add(fx,g('tT')+.05+z*.26,boom(),.22+.03*z)
+    fx+=lp(ns(D+.1)[:n],180)*env(0,g('t3'),.4)*.10
+    add(fx,g('t1'),snort(.5),.12);add(fx,g('t2')+.25,roar(1.5),.19);add(fx,g('t2')+.25,boom(),.35);fx+=wind(400,3000,2)*.06*env(g('t2')+.3,g('t3'))
+    fx+=lp(sum(np.sign(np.sin(2*np.pi*(70+9*np.sin(2*np.pi*.7*tt))*h*tt)) for h in(1,1.5)),700)*env(g('t3'),g('t4'),.1)*.018;add(fx,g('t3')+.5,roar(.8),.10);horn(g('t3')+1.3,(62,66),.25,.03)
+    for z in range(5):add(fx,g('t3')+.3+z*.43,bp(ns(.05),2500,9000)*np.exp(-q(.05)*60),.14)
+    cutw('t4','t6','t7','t9','tMl','tw')
+    for t in np.arange(g('t4')+.1,g('tPr')-.1,.17):add(fx,t,np.sin(2*np.pi*R.choice([1200,1500,1800])*q(.04))*np.exp(-q(.04)*60),.03)
+    for z in range(3):add(fx,g('tPr')+.32+z*.26,slide(520,500,.17,(1,.6,.5,.3)),.09)
+    add(fx,g('t5')+.4,slide(90,240,g('tB')-.6-g('t5'),(1,.5,.4)),.06)
+    for z in range(4):add(fx,g('tB')-.3+z*.22,bp(ns(.12),200,900)*np.exp(-q(.12)*20),.22)
+    crunch(g('tSn')+.03,.7);add(fx,g('tSn')+.05,boom(),.6);add(fx,g('tSn')+.28,bp(ns(.5),300,4000)*np.exp(-q(.5)*8),.35)
+    for a_,b_,st in(('t6','tV',.45),('tV','t7',.24),('t7','t8',.24)):
+        for t in np.arange(g(a_)+.05,g(b_)-.05,st):add(fx,t,boom()[:int(.5*sr)],.12)
+    add(fx,g('t7')+1.2,ding(84),.06);add(fx,g('t8')+.1,slide(400,900,.3),.05);add(fx,g('tI')+.35,wh(.5),.25);add(fx,g('tI')+.95,bp(ns(.3),250,2500)*np.exp(-q(.3)*14),.45);add(fx,g('tI')+1.25,ding(88),.04)
+    steps(g('t9'),g('tMl'),.155,.22)
+    for t in np.arange(g('t9')+.1,g('tMl')-.1,.24):add(fx,t,boom()[:int(.4*sr)],.13)
+    for z,k_ in enumerate((72,76,79,76,74,77,81,79,72,76)):add(wet,g('tMl')+.05+z*.3,bell(k_,.8),.05)
+    for t in np.arange(g('tMl')+.1,g('tw')-.1,.21):add(fx,t,bp(ns(.06),500,2600)*np.exp(-q(.06)*50),.20)
+    add(fx,g('tS')+.1,ding(96),.07);add(fx,g('tS')+.2,ding(91),.07);fx+=crowd(g('tMl'),g('tw'),.02)
+    horn(g('tw')+.08,(60,64,67,72),.7,.035);add(fx,g('tN')+.3,ding(88),.05);add(fx,g('tH')+.5,snort(.5),.22);add(fx,g('tH')+1.0,slide(300,190,.18,(1,.6)),.10)
+if K=='6-elephant':
+    horn(.05,(60,64,67,72),.4,.03);add(fx,.4,ding(91),.05);add(fx,g('t1')+.3,ding(88),.04)
+    fx+=sum(np.sin(2*np.pi*M(k_)*tt) for k_ in(72,76,79))*env(g('t2'),g('t3'),.3)*.020;add(fx,g('t2')+.1,bell(84,1.8),.08);steps(g('t3'),g('t4')-.4,.26,.24);add(fx,g('t4')-.35,bp(ns(.25),150,1500)*np.exp(-q(.25)*18),.45)
+    add(fx,g('t4')+.35,ding(79),.05);birds((g('t4')+.6,g('t4')+.8,12.2,22.4))
+    for z in range(4):add(fx,g('tE')-.05+z*.3,boom(),.20)
+    add(fx,g('tE')-.1+1.0,trumpet(.7)[:int(.55*sr)],.05);cutw('t5','t6','t7','t8','t10','t11')
+    add(fx,g('tC')+.15,slide(180,330,.5,(1,.5,.4)),.08);add(fx,g('tC')+.55,bp(ns(.3),200,1500)*np.exp(-q(.3)*14),.4)
+    for z in range(3):add(fx,g('tC')+.7+z*.22,slide(260,200,.12,(1,.6,.4)),.06/(z+1))
+    for a_,b_,st in(('t6','t7',.285),('t8','tO',.285),('tO','t9',.5),('t10','t11',.34)):
+        for t in np.arange(g(a_)+.08,g(b_)-.05,st):add(fx,t,boom()[:int(.5*sr)],.13)
+    add(fx,g('t6')+1.5,ding(84),.06)
+    for z,t in enumerate(np.arange(g('t7')+.1,g('t8')-.2,.16)):add(fx,t,slide((210,330)[z%2],(270,280)[z%2],.12,(1,.7,.5,.3)),.045)
+    add(fx,g('tA')+.1,slide(150,140,.4,(1,.9,.8,.6)),.06)
+    for z in range(2):add(fx,g('t9')+.35+z*.75,slide(170,420,.35,(1,.5)),.10)
+    add(fx,g('tAg')+.05,trumpet(1.1),.13);steps(g('t10'),g('t11'),.155,.2);add(fx,g('t11')+.55,slide(300,900,.7),.04);add(fx,g('tH')+.15,slide(300,960,.6),.04);add(fx,g('tH')+.75,ding(84),.04)
+    fx+=np.sin(2*np.pi*46*tt)*env(g('t13'),g('t14'),.6)*.06;add(fx,g('t13')+.1,boom(),.35);add(fx,g('tT')+.02,boom(),.28)
+    for z in(0,.18):add(fx,g('tT2')-.05+z,slide(2200,3400,.14,(1,.6,.4)),.06)
+    add(fx,g('t14')-.12,trumpet(.5),.10);add(fx,g('t14')+.02,wh(.5),.30);add(wet,g('t14')+.5,sad(),.08)
+    for z in range(4):add(fx,g('t14')+.7+z*.62,slide(240,200,.22,(1,.7,.5)),.03)
+if K=='7-hippo':
+    birds((.2,.35,5.4,6.1));add(fx,.35,ding(79),.05)
+    for z,t in enumerate((.6,2.9,5.3,5.9,6.6,8.0)):add(fx,t,ribbit(260+30*(z%3)),.05)
+    add(fx,g('tH')+.35,lp(roar(.8),900),.22);cutw('t2','t5','t6');add(fx,g('t2')+.1,ding(91),.07);add(fx,g('t2')+.22,ding(96),.05)
+    fx+=lp(ns(D+.1)[:n],650)*(.55+.45*np.sin(2*np.pi*.5*tt))*env(g('t3'),g('t4'),.2)*.10
+    for z in range(5):add(fx,g('t3')+.4+z*.33,slide(300+40*(z%3),620,.09),.06)
+    add(fx,g('t3')+1.3,snort(.4),.10);add(fx,g('t4')+.5,ding(84),.04)
+    for t in np.arange(g('t5')+.05,g('t6')-.05,.19):add(fx,t,boom()[:int(.4*sr)],.13)
+    steps(g('t5'),g('t6'),.155,.2);fx+=wind(500,2600,1.1)*.03*env(g('t5'),g('t6'));add(fx,g('t5')+1.7,wh(.5),.2)
+    for t in np.arange(g('t6')+.05,g('t8')-.05,.042):add(fx,t,click(),.06)
+    for z in range(6):add(fx,g('t6')+.5+z*.52,bp(ns(.05),2500,9000)*np.exp(-q(.05)*60),.11)
+    add(fx,g('t8')+.1,slide(600,240,.6,(1,.5)),.05);add(fx,g('t9'),click(),.8);add(fx,g('t9')+.04,slide(420,90,.35,(1,.6,.4)),.08)
+    for z in range(4):add(fx,g('t9')+.5+z*.15,ding(76+z*3),.05)
+    add(fx,g('tF')+.02,ding(96),.08);add(fx,g('tF')+.02,boom(),.22)
+    for z,ks in enumerate(((60,64,67,72),(65,69,72,77))):add(wet,g('t10')+z*.68,pad(ks,1.0,3500,.12),.22)
+    for z in range(8):add(wet,g('t10')+.05+z*.085,pluck((72,76,79,84,88,91,96,100)[z],1.2,.3,3),.05)
+    add(fx,g('t11')+.05,wh(1.7),.30);add(fx,g('t11')+.1,slide(500,1100,.8,(1,.3)),.03);add(fx,g('t12')-.12,boom(),.32);add(fx,g('t12')-.1,bp(ns(.4),150,1400)*np.exp(-q(.4)*10),.4)
+    add(wet,g('t12')+.45,sad(),.09);add(fx,g('t12')+1.45,snort(.5),.08);add(fx,g('t12')+2.0,click(),.6)
+if K=='8-cat':
+    add(fx,.35,ding(79),.05);add(fx,g('tH')+.35,meow(470,.6),.09);fx+=purr(g('t2'),g('t3'),.05);add(fx,g('t1')+.02,boom(),.16);add(fx,g('t1')+1.2,meow(360,.8),.06);cutw('t2','t4','t6','t7','t9','t11')
+    add(fx,g('t2')+.1,ding(88),.05);add(fx,g('t3')+.1,bp(ns(.25),1500,7000)*np.exp(-q(.25)*10),.20);add(fx,g('t3')+.75,bp(ns(.05),1500,7000)*np.exp(-q(.05)*50),.5);add(fx,g('t3')+.82,bell(100,1.0),.08)
+    for t in np.arange(g('t4'),g('t6')-.05,.143):add(fx,t,bp(ns(.05),200,1500)*np.exp(-q(.05)*70),.20)
+    fx+=wind(600,3800,1.4)*.045*env(g('t4'),g('t6'));add(fx,g('tN')+.4,ding(84),.07);add(fx,g('t5')+.8,wh(.5),.3);steps(g('tR'),g('t6'),.12,.2);add(fx,g('tR')+1.2,wh(.6),.35);add(fx,g('tR')+1.5,sad()[:int(.5*sr)],.03)
+    fx+=crowd(g('t6'),g('t7'),.09)+crowd(g('t9'),g('t10'),.06);horn(g('t6')+.08,(60,64,67,72),.7,.035);horn(g('t9')+.05,(60,65,69,72),.6,.03)
+    typing(g('t7')+.1,g('tK')-.1,.13);add(fx,g('tK')+.02,bp(ns(.15),150,1500)*np.exp(-q(.15)*25),.4);typing(g('tK')+.05,g('t9')-.1,.05);fx+=purr(g('tK'),g('t9'),.06)
+    add(fx,g('t10')+.3,meow(300,1.2),.07);birds((g('t11')+.3,g('t11')+.5,g('t12')+.9,g('t14')+.5,g('t15')+.9),2900)
+    add(fx,g('t12')+.4,slide(700,900,.10),.05);add(fx,g('t13')+.15,slide(900,700,.10),.05);add(fx,g('t13')+.7,slide(500,480,.06),.04);add(fx,g('t14')+.25,bp(ns(.2),150,900)*np.exp(-q(.2)*18),.4);fx+=purr(g('t14')+.3,D,.05)
+    horn(g('tT')+.02,(60,64),.3,.03);horn(g('tT')+.36,(55,59),.5,.03);add(wet,g('t16')+.9,sad(),.07)
 ir=R.standard_normal(int(1.8*sr))*np.exp(-np.arange(int(1.8*sr))/sr*3.4);ir=bp(ir,200,6500);ir/=np.sqrt(np.sum(ir**2));ir2=np.roll(ir,311)*R.choice([-1,1],len(ir))
 en=np.convolve(np.abs(v),np.ones(6000)/6000,'same');dk=1/(1+5.5*en);out=[v+((wet*.8+fftconvolve(wet,x)[:n]*.4)*1.25+dry)*dk*.85+fx*(.45+.55*dk)*.85 for x in(ir,ir2)]
 y=np.stack(out,1)*1.3;k=int(sr*.006)|1;gg=minimum_filter1d(np.minimum(1,.84/np.maximum(1e-9,abs(y).max(1))),k);w=np.hanning(k+2)[1:-1];y*=np.convolve(np.pad(gg,k//2,'edge'),w/w.sum(),'valid')[:,None];f=int(.06*sr);y[-f:]*=np.linspace(1,0,f)[:,None];y[:480]*=np.linspace(0,1,480)[:,None];sf.write(N+'_mix.wav',y,sr);print(N,'dur',round(D,2),'rms',round(20*np.log10(np.sqrt(np.mean(y**2))),1),'voice',round(20*np.log10(1e-9+1.3*np.sqrt(np.mean(v**2))),1),'lim',round(gg.min(),2))
