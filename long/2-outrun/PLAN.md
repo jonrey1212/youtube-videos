@@ -54,3 +54,7 @@ Set up a folder outside the repository: `longkit/lib.js guy.js kit2.js` plus eve
 - [x] 15-hunters
 - [x] 16-answer
 - [x] 17-last
+
+## Clips, in posting order. Post only after the long video is public, with its title and link in the YouTube description. Tick when posted on all three.
+Title | link | description. Tags for all: what if, can you outrun, animals, animal facts, speed, science, funny, animation, plus the animal.
+- [ ] 7-hippo | Can You Outrun a Hippo? | https://d2ol7oe51mr4n9.cloudfront.net/user_3JKKG8B5Xowpl3QIkOqsdiTvj9i/8802c841-fbd0-4891-81e1-f3ebbcc4ab35.mp4 | He's shaped like a couch and he spends all day in the water. Then scientists went through the videos, and at top speed all four of his feet leave the ground. Would you race him?
