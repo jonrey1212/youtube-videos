@@ -8,3 +8,6 @@ Same look as `kit/`, but one file per chapter, 1920x1080 at 24 fps, and a tall 1
 4. `python3 sound.py NAME` needs a mood line and effects for each chapter number. `9-board` is the scoreboard: 2.4 seconds per entry, cut between chapters.
 5. Render: `nohup bash q.sh 0 > q0.log 2>&1 &` and the same with 1. About 5 minutes per 28-second chapter. Keep the turn active while it runs.
 6. Join each chapter with `join.sh`, cut in the scoreboard pieces, export HEVC or AV1 under 95 MB.
+
+## Shorts with this kit (31 December 2026)
+The hiccups Short was made with `long/2-outrun/scenes/stage.js` and this kit in the tall format: `film.py NAME stills ... tall`, `film.py NAME part 0 2 tall`. It is faster than `kit/`, because poses, people, floors and signs are ready. Use `tall:1` in `mv`, and `K.timer(label, fn)` for the counter. With the camera 4 units away only 1.7 units of width are visible: two people at x -0.45 and 0.45 fit.

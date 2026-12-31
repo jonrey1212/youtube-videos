@@ -27,7 +27,11 @@ Set up a folder outside the repository: `longkit/lib.js guy.js kit2.js` plus eve
 - He wears jeans (`pants:'#4a78b8'`) all the way through; the headband is only for the stadium.
 - Counter: 1-0 after the snail, 2-0 after the sloth, 5-0 after the T. rex. The cat is a tie: neither number moves.
 - `ph('...')` drops hyphens: "three-toed" is `threetoed`.
-- New sets so far: stadium at dusk (intro), English village lane, pub and portrait room (snail), rainforest (sloth), farm and western sunset (chicken). Do not use them again, except the stadium for chapters 13 and 16.
+- Counter so far: 5-1 elephant, 5-2 hippo, 5-2 cat (tie), 6-2 bear, 6-3 ostrich, 6-4 cheetah, 6-5 pronghorn. Chapter 13 starts at 6-5.
+- `scenes/stage.js` (31 December) holds the poses `me`, `run`, `walk`, the dog (`mkdog`, then `.go`), hats for other people, floors, signs, cars, trees, confetti. Import it instead of race.js. Read c9.js or c12.js first as a pattern. `rex.js` is the T. rex with moving legs.
+- Sets used, do not use again: stadium at dusk (intro; may come back in 13 and 16), village lane, pub, portrait room, rainforest, farm, savanna at noon, campfire, racecourse, garden shed, coast road at sunset, volcano jungle, cinema, lab, mall, trophy room, plain under a snow mountain, debate stage, pink river, couch shop, video room, clouds, cat flat, insurance desk, hallway, podium arena, desk, suburban street, autumn forest, ski slope, lake, ranger station, red dunes, two-legged podium, airport gate, runway, vet, night drag strip, car showroom, phone shop, green storm plain, sagebrush country, private school, detective board, ice age, museum, press conference.
+- Pitfalls: a wide side view shows the end of a flat sky, so use the cylinder sky of c8.js when the camera turns more than about 25 degrees. `ph('words',n)` finds the n-th match: look at the printed cut times, they must rise. Every shot must set `visible` for everything it uses, because the picture is rendered in two halves.
+- Sound of chapters 3 to 8 was tested with the narration on 31 December: levels match, every word is heard. `python3 finish_long.sh long/2-outrun LINK '' 'names'` in the sandbox does that test for a few chapters. The recording's job is `job` in timing.json.
 - [x] 0-intro
 - [x] 1-snail
 - [x] 2-sloth
