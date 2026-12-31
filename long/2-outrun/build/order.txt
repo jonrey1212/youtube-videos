@@ -10,3 +10,4 @@
 9-bear
 10-ostrich
 11-cheetah
+12-pronghorn
