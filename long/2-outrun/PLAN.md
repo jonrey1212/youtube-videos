@@ -48,6 +48,6 @@ Set up a folder outside the repository: `longkit/lib.js guy.js kit2.js` plus eve
 - [x] 12-pronghorn
 - [x] 13-turn
 - [x] 14-antelope
-- [ ] 15-hunters
+- [x] 15-hunters
 - [ ] 16-answer
 - [ ] 17-last
