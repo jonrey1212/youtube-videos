@@ -32,10 +32,10 @@ Set up a folder outside the repository: `longkit/lib.js guy.js kit2.js` plus eve
 - [x] 1-snail
 - [x] 2-sloth
 - [x] 3-chicken
-- [ ] 4-mamba
+- [x] 4-mamba
 - [x] 5-trex
 - [x] 6-elephant
-- [ ] 7-hippo
+- [x] 7-hippo
 - [ ] 8-cat
 - [ ] 9-bear
 - [ ] 10-ostrich

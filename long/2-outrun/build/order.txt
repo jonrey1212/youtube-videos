@@ -2,5 +2,7 @@
 1-snail
 2-sloth
 3-chicken
+4-mamba
 5-trex
 6-elephant
+7-hippo
