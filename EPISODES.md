@@ -6,4 +6,4 @@
 - What If You Sank to the Bottom of the Ocean? (what-if-you-sank-to-the-bottom-of-the-ocean.mp4, voices/1-ocean, 29 December 2026)
 - LONG: How Long Would You Last on Every Planet? (long/1-every-planet, 29 December 2026, https://www.youtube.com/watch?v=9Ga4y3RZsMc)
 - CLIP: What If You Went to Uranus? (long/1-every-planet/clips/6-uranus.mp4, 30 December 2026. YouTube https://www.youtube.com/watch?v=3INJFkK5dYA, TikTok https://tiktok.com/@the.pill.machine/video/7725146537562475789, Instagram https://www.instagram.com/reel/DhlLZd8hbKb/ at 12:34 PM ET after 20 minutes of "sending": slow is not failed)
-- What If You Never Cut Your Nails? (what-if-you-never-cut-your-nails.mp4, voices/6-nails, 30 December 2026. YouTube https://www.youtube.com/watch?v=SS8wmaoYGL4, TikTok and Instagram scheduled for 7:00 PM ET through Buffer)
+- What If You Never Cut Your Nails? (what-if-you-never-cut-your-nails.mp4, voices/6-nails, 30 December 2026. YouTube https://www.youtube.com/watch?v=SS8wmaoYGL4, TikTok https://tiktok.com/@the.pill.machine/video/7725251286337129742, Instagram https://www.instagram.com/reel/Dhl5B8HTicD/, both 7:01 PM ET)

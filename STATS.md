@@ -9,6 +9,7 @@ Sources: TikTok and Instagram from Buffer (list_posts with includeMetrics, every
 | Bottom of the ocean | 29 Dec, 1 PM | 1,257 at 23 h (17 likes) | 756 at 10 h (67 likes) | 229 at 11 h | IG 13.9 s, TT 10.3 s | 30 Dec, noon |
 | LONG every planet | 29 Dec, 9:46 PM | 3 at 14 h | - | - | - | 30 Dec, noon |
 | Clip: Uranus | 30 Dec, 12:14 PM | posted | posted | posted 12:34 PM | - | - |
+| Never cut your nails | 30 Dec, 6:30 PM | posted | posted 7:01 PM | posted 7:01 PM | - | - |
 
 TikTok and Instagram ages above are the age when Buffer last refreshed them (29 Dec, about 10 to 11 PM ET), not the age at noon on 30 December. Buffer refreshes them once a day.
 
