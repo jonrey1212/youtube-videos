@@ -6,3 +6,5 @@ Making order and titles: 1 hiccups "What If Your Hiccups Never Stopped?" | 10 te
 - Counting: the 89-day man no longer holds the record (broken December 2025). Never call him the record holder.
 - Blinking and teeth: no caption that invites people to try it.
 Sources: smithsonianmag.com (Osborne, hiccups) and Wikipedia; guinnessworldrecords.com and smithsonianmag.com (quiet room); npr.org (count to a million); entomology.mgcafe.uky.edu/ef646 and hgic.clemson.edu (dust mites); popsci.com and livescience.com (Sun gone); nationalgeographic.com and livescience.com (quicksand); healthline.com and petmd.com (blinking, goldfish, cat sleep); nasa.gov EMU guide and howstuffworks.com (spacesuit air); kids.frontiersin.org and PMC5488704 (memory); garfield.library.upenn.edu 1982 and periobasics.com (1965 gum experiment); nationalzoo.si.edu (lion weight); science.nasa.gov and math.ucr.edu (black hole).
+
+Used: 1 hiccups (31 December 2026, in READY.md). Its last word times were wrong by half a second and are corrected in 1-hiccups.json. Look at `env` in the file when two words share one time.
