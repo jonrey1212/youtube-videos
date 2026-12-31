@@ -86,7 +86,7 @@ def cheer(x,d=1.0,a=.07):
 hic=lambda f=430:np.concatenate([slide(f,f*2.1,.085,(1,.5,.3)),np.zeros(int(.02*sr)),bp(ns(.03),500,3000)*np.exp(-q(.03)*120)*.5])
 H=c['hics']
 for z,t in enumerate(H):
-    if abs(t-g('tK'))<.05:add(fx,t+.02,boom(),.14);continue
+    if abs(t-g('tK'))<.05:continue  # nothing over the narrator's own hic
     add(fx,t,hic(430+25*(z%3)+(150 if z==len(H)-1 else 0)),.20);add(fx,t+.02,slide(170,420,.16,(1,.4)),.06)
 # library
 fx+=lp(ns(D+.1)[:n],400)*env(0,g('t1'),.2)*.03
@@ -110,8 +110,8 @@ for z in range(3):add(fx,g('tM')+.12+z*.5,hic(300),.07)
 for z,k_ in enumerate((72,79,76,84,79,76)):add(wet,g('t9')+.05+z*.5,bell(k_,1.0),.05)
 add(wet,g('tF')+.1,pad((60,64,67,72),1.5,2600,.2),.14)
 for z,ks in enumerate(((60,64,67),(65,69,72),(67,71,74))):add(wet,g('t10')+z*1.0,sum(np.sin(2*np.pi*M(k_)*h_*q(1.15))/h_ for k_ in ks for h_ in(1,2,4))*np.minimum(1,q(1.15)*12)*np.minimum(1,(1.15-q(1.15))*8),.022)
-fx+=np.sin(2*np.pi*55*tt)*env(g('tU')-.1,g('tK'),.2)*.06
-fx+=crowd(g('tC'),D,.06)
+fx+=np.sin(2*np.pi*55*tt)*env(g('tU')-.1,g('tK')-.15,.2)*.05
+fx+=crowd(g('tC')+.1,D,.06)
 for z,k_ in enumerate((72,76,79,84,79,84)):add(wet,g('tC')+.1+z*.14,bell(k_,1.6),.06)
 ir=R.standard_normal(int(1.8*sr))*np.exp(-np.arange(int(1.8*sr))/sr*3.4);ir=bp(ir,200,6500);ir/=np.sqrt(np.sum(ir**2));ir2=np.roll(ir,311)*R.choice([-1,1],len(ir))
 en=np.convolve(np.abs(v),np.ones(6000)/6000,'same');dk=1/(1+5.5*en);out=[v+((wet*.8+fftconvolve(wet,x)[:n]*.4)*1.25+dry)*dk*.85+fx*(.45+.55*dk)*.85 for x in(ir,ir2)]
