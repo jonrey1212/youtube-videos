@@ -6,3 +6,4 @@
 5-trex
 6-elephant
 7-hippo
+8-cat
