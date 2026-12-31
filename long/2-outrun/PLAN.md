@@ -35,7 +35,7 @@ Set up a folder outside the repository: `longkit/lib.js guy.js kit2.js` plus eve
 - ALL 18 CHAPTERS ARE BUILT (31 December, evening). 10 min 55 s together. Chapters 13 to 17 were mixed with the narration in the sandbox: every word is heard, levels match the rest.
 - Next: join everything with finish_long.sh, watch the whole contact sheet, check the length, then publish on Sunday 3 January. thumbnail.jpg is ready (scenes/c50.js, `python3 shot.py 50-thumb 2.03`; needs a small 50-thumb.json).
 - Clips: `film.py NAME part 0 2 tall`. Look at `tall` stills first: openings with two animals side by side are cropped. Fix them in the scene with `K.TALL` (see c7.js), which leaves the wide picture alone. Silent clips go to clips/NAME_silent.mp4; in the sandbox run finish_long.sh for that one chapter and put its NAME_mix.wav on the silent clip.
-- Clip candidates in order: 7-hippo (built), 5-trex, 8-cat, 9-bear, 11-cheetah, 4-mamba, 10-ostrich, 14-antelope, 17-last. Do not post one before the long video is public.
+- Clip candidates in order: 7-hippo (built), 8-cat, 9-bear, 5-trex, 4-mamba, 10-ostrich, 14-antelope, 17-last. Not 11-cheetah: half its shots are cropped in the tall format and it ends on a teaser ("about to matter"). Do not post one before the long video is public.
 - [x] 0-intro
 - [x] 1-snail
 - [x] 2-sloth
