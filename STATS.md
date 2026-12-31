@@ -10,7 +10,7 @@ Sources: TikTok and Instagram from Buffer (list_posts with includeMetrics, every
 | LONG every planet | 29 Dec, 9:46 PM | 5 at 38 h | - | - | - | 31 Dec, noon |
 | Clip: Uranus | 30 Dec, 12:14 PM | 1,081 at 24 h (9 likes) | 705 at 9 h (87 likes) | 134 at 11 h | IG 9.7 s, TT 9.0 s | 31 Dec, noon |
 | Never cut your nails | 30 Dec, 6:30 PM | 1,141 at 18 h (7 likes) | 144 at 2 h (11 likes) | 297 at 4 h | IG 15.3 s, TT 13.4 s | 31 Dec, noon |
-| Clip: Saturn's rings | 31 Dec, 12:14 PM | 88 at 7 min | posted | posted | - | 31 Dec, noon |
+| Clip: Saturn's rings | 31 Dec, 12:14 PM | 88 at 7 min | posted | posted 12:30 PM | - | 31 Dec, noon |
 
 TikTok and Instagram ages above are the age when Buffer last refreshed them (30 Dec, 9:07 PM ET for TikTok, 11:04 PM for Instagram), not the age at noon on 31 December. Buffer refreshes them once a day.
 
