@@ -50,4 +50,4 @@ Set up a folder outside the repository: `longkit/lib.js guy.js kit2.js` plus eve
 - [x] 14-antelope
 - [x] 15-hunters
 - [x] 16-answer
-- [ ] 17-last
+- [x] 17-last
