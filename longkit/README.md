@@ -11,3 +11,5 @@ Same look as `kit/`, but one file per chapter, 1920x1080 at 24 fps, and a tall 1
 
 ## Shorts with this kit (31 December 2026)
 The hiccups Short was made with `long/2-outrun/scenes/stage.js` and this kit in the tall format: `film.py NAME stills ... tall`, `film.py NAME part 0 2 tall`. It is faster than `kit/`, because poses, people, floors and signs are ready. Use `tall:1` in `mv`, and `K.timer(label, fn)` for the counter. With the camera 4 units away only 1.7 units of width are visible: two people at x -0.45 and 0.45 fit.
+
+Teeth Short (1 January 2027): ready/what-if-you-never-brushed-your-teeth/episode.js is the newest pattern (film.py 22-teeth, needs stage.js and race.js from long/2-outrun/scenes). `"tail":1.5` in the voice json holds the last picture longer, for a final gag after the last word. lib.js now reads an optional tallfix.json. Before building, print `env` around long pauses: word times at the start of a sentence after a pause are often too early.

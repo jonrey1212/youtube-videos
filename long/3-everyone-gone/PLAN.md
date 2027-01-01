@@ -1,5 +1,5 @@
 # What If Everyone Disappeared Except You?
-Status: script finished and independently fact-checked on 29 December 2026. Not recorded yet: make the recording as hf/README.md says when the video before it is nearly built.
+Status: script finished and independently fact-checked on 29 December 2026. NEXT LONG VIDEO, for Sunday 10 January. Not recorded yet: on 1 January the credit limit for the week (80) was already used up (92 on 30 December). Record it on or after Monday 4 January, first thing (about 45 credits), then build three to five chapters a night.
 - Length: about 10 minutes, one recording of the whole script.txt.
 - Thumbnail idea: him tiny on an empty highway under the Milky Way, dog beside him, text DAY 1.
 - Running counter: Time since everyone left.
