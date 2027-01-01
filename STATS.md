@@ -14,6 +14,11 @@ Sources: TikTok and Instagram from Buffer (list_posts with includeMetrics, every
 
 TikTok and Instagram ages above are the age when Buffer last refreshed them (30 Dec, 9:07 PM ET for TikTok, 11:04 PM for Instagram), not the age at noon on 31 December. Buffer refreshes them once a day.
 
+## Note, 31 December 2026, 7:20 PM: Saturn on TikTok
+- The user saw 2 views in the TikTok app about 7 hours after posting, and no notice about review or restrictions. Buffer had not refreshed yet. Uranus (same format, same posting method, same time of day) had 705 at 9 h.
+- Read it as "not shown", not as "disliked": leave it out of the medians and do not count it as a loser for planet clips. Cause unknown. Do not delete or repost it.
+- Test: the whale Short (TikTok, 31 December, 7:01 PM). In the hundreds at the next refresh: Saturn was a one-off. Also in single digits: suspect the account, and tell the user in the first line.
+
 ## Reading, 31 December 2026, noon
 - No winner on any platform: nothing is at three times the median or near 5,000 views. No loser yet by the 72 hour rule. Earth on TikTok (270 at 69 h, against 760 to 849 for sleep and ocean) will very likely be one at the next refresh.
 - YouTube: five Shorts, all between 1,081 and 1,460 views. Uranus had 1,081 at 24 h, ocean 1,257 at 23 h, nails 1,141 at 18 h. In the last day Earth gained 4 views, sleep 2 and ocean lost 3. One test in the feed, then nothing.
