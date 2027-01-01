@@ -1,5 +1,5 @@
 // Shared pieces for the planet video: chair, sandwich, poses, sky, planets, timer
-import{TALL,OW,OH,T,RB,drawGuy,cl,lerp,ease,spring,W_,at,talk,DUR,cam,cv,mat,add,box,cyl,wood,spot,pt,Spr,look,F,blink,rnd,start}from'./lib.js';
+import{TALL,OW,OH,T,RB,drawGuy,cl,lerp,ease,spring,W_,at,talk,DUR,cam,cv,mat,add,box,cyl,wood,spot,pt,Spr,look,F,blink,rnd,start,tfix}from'./lib.js';
 export*from'./lib.js';
 export const INK='#15121f',sin=Math.sin,cos=Math.cos,PI=Math.PI,nz=s=>s.toLowerCase().replace(/[^a-z']/g,'');
 export const ph=(p,k0=0)=>{const q=p.split(' ');let c=0;for(let i=0;i<W_.length;i++)if(q.every((x,k)=>W_[i+k]&&(nz(W_[i+k][0])===x||nz(W_[i+k][0]).startsWith(x+"'")))&&c++===k0)return W_[i][1];throw Error('no phrase '+p)};
@@ -41,6 +41,6 @@ export const sand=(st=0,hand=1,k=1,bite=0,rot=0)=>(c,a,b)=>{const q=(hand?b:a)||
 export const P=(t,o={})=>c=>{for(const k in o)if(o[k]===undefined)delete o[k];drawGuy(c,Object.assign({lh:[-54,-14],rh:[54,-14],wide:.7,brow:[2,0],mouth:[0,.7,.2],teeth:1,hair:.04*sin(t*1.7)},o,{lid:Math.max(o.lid||0,o.nb?0:blink(t,2.7)),sq:(o.sq||1)*(1+.008*sin(t*2.2)),tilt:(o.tilt||0)+.02*sin(t*1.1)}))};
 export const nf=q=>{q.m.material.fog=false;return q};
 // camera move between two framings: [x,y,z, tx,ty,tz, fov]
-export const mv=(t,a,b,A,B,o={})=>{const k=o.lin?cl((t-a)/(b-a)):ease(t,a-.35*(b-a)*.3,b+.35*(b-a)*.3),L=i=>lerp(A[i],B[i],k);look(L(0),L(1),L(2),L(3),L(4),L(5),lerp(A[6]||38,B[6]||38,k),o.roll||0,t,o.hs==null?1.2:o.hs,o.tall||1.28);const d=TALL?(o.tall||1.28):1,fz=o.f==null?Math.hypot(L(0)-L(3),L(1)-L(4),L(2)-L(5)):lerp(o.f,o.f2==null?o.f:o.f2,k);F(fz*d,o.ap==null?.35:o.ap,o.ex||1.25,o.tint)};
+export const mv=(t,a,b,A,B,o={})=>{const k=o.lin?cl((t-a)/(b-a)):ease(t,a-.35*(b-a)*.3,b+.35*(b-a)*.3),L=i=>lerp(A[i],B[i],k);look(L(0),L(1),L(2),L(3),L(4),L(5),lerp(A[6]||38,B[6]||38,k),o.roll||0,t,o.hs==null?1.2:o.hs,o.tall||1.28);const d=TALL?(o.tall||1.28)*tfix(t)[3]:1,fz=o.f==null?Math.hypot(L(0)-L(3),L(1)-L(4),L(2)-L(5)):lerp(o.f,o.f2==null?o.f:o.f2,k);F(fz*d,o.ap==null?.35:o.ap,o.ex||1.25,o.tint)};
 // timer box
 export const timer=(label,fn)=>({draw(o,t){const v=fn(t);if(!v)return;const[txt,hot]=v;o.save();const X=OW/2,Y=TALL?205:92,w=TALL?420:400,h=TALL?120:112;o.translate(X,Y);o.fillStyle='rgba(10,9,20,.74)';o.strokeStyle=hot?'#ff5a5f':'#ffc83d';o.lineWidth=5;o.beginPath();o.roundRect(-w/2,-h/2,w,h,24);o.fill();o.stroke();o.textAlign='center';o.fillStyle='#d9d6e6';o.font='28px "Inter Display Black"';o.fillText(label,0,-20);o.fillStyle=hot?'#ff6b6f':'#ffc83d';o.font='58px "Inter Display Black"';o.fillText(txt,0,38);o.restore()}});
