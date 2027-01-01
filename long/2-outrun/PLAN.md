@@ -1,5 +1,54 @@
 # Can You Outrun Every Animal on Earth?
-Status: RECORDED on 30 December 2026 (10:43, his narrator, every word checked). timing.json and chapters.json are here; hf/README.md says how to build. Chapters built: see the list below. Aim: publish Sunday 3 January 2027 if every chapter is good; otherwise Wednesday 6 January.
+Status: READY TO PUBLISH on Sunday 3 January 2027, morning. Joined and checked on 1 January 2027: every word heard in the finished file, the whole contact sheet looked at, sound -17.5 dB, peak -1.3 dB, 10:55, 1920x1080.
+
+## READY TO PUBLISH
+- File (277 MB, HEVC, full quality): https://d2ol7oe51mr4n9.cloudfront.net/user_3JKKG8B5Xowpl3QIkOqsdiTvj9i/f4f8a10a-eedc-40b6-b949-46de42cd741f.mp4
+- SMALLFILE
+- Thumbnail: https://raw.githubusercontent.com/jonrey1212/youtube-videos/uploads/long/2-outrun/thumbnail.jpg
+- Title: Can You Outrun Every Animal on Earth?
+- Tags: what if, can you outrun, animals, animal facts, fastest animals, speed, running, hippo, cheetah, t rex, pronghorn, persistence hunting, science, funny, animation
+- After publishing: playlist PLJtFNMX7Il8U, one comment ("You lost to a couch. Which loss hurt the most: hippo, cat or ostrich?"), put the YouTube link into the clip descriptions below.
+- Description (everything between the lines):
+---
+You, in jeans, against every animal on Earth, from a garden snail to the fastest thing in North America. You win a few. You lose to a couch. And there is one race almost nothing can beat you at.
+
+Which loss hurt the most: the hippo, the cat or the ostrich?
+
+0:00 The rules
+0:32 Race 1: the snail
+1:05 Race 2: the sloth
+1:32 Race 3: the chicken
+1:52 Race 4: the black mamba
+2:25 Race 5: T. rex
+3:10 Race 6: the elephant
+3:51 Race 7: the hippo
+4:18 Race 8: the house cat
+4:56 Race 9: the bear
+5:37 Race 10: the ostrich
+6:06 Race 11: the cheetah
+6:42 Race 12: the pronghorn
+7:27 The wrong race
+7:54 The long one
+8:57 People against horses
+9:53 The answer
+10:07 One last racer
+
+Animal speeds are estimates and sources disagree, above all on T. rex, the chicken and the house cat. If you ever meet a real bear, listen to the park rangers, not to a cartoon.
+
+Sources:
+https://www.guinnessworldrecords.com/world-records/70393-fastest-snail-racing
+https://www.livescience.com/43559-black-mamba.html
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5518979/
+https://www.colorado.edu/today/2003/04/01/can-elephants-really-run-yes-and-no-say-researchers
+https://peerj.com/articles/17675/
+https://tpwd.texas.gov/publications/nonpwdpubs/young_naturalist/animals/animal_speeds/
+https://nationalzoo.si.edu/animals/news/how-fast-ostrich-and-more-fun-facts
+https://www.nationalgeographic.com/animals/article/130612-cheetah-speed-hunting-big-cats-animal-science
+https://www.discovermagazine.com/fossils-show-pronghorn-speed-predates-the-american-cheetah-by-5-million-years-48644
+https://news.harvard.edu/gazette/story/2007/04/humans-hot-sweaty-natural-born-runners/
+https://en.wikipedia.org/wiki/Man_versus_Horse_Marathon
+https://en.wikipedia.org/wiki/Iditarod
+---
 - Length: about 10 minutes, one recording of the whole script.txt.
 - Thumbnail idea: his face mid-scream, a hippo in the air behind him, text 19 MPH.
 - Running counter: Wins and losses after every race.
@@ -33,7 +82,7 @@ Set up a folder outside the repository: `longkit/lib.js guy.js kit2.js` plus eve
 - Pitfalls: a wide side view shows the end of a flat sky, so use the cylinder sky of c8.js when the camera turns more than about 25 degrees. `ph('words',n)` finds the n-th match: look at the printed cut times, they must rise. Every shot must set `visible` for everything it uses, because the picture is rendered in two halves.
 - Sound of chapters 3 to 12 was tested with the narration on 31 December: levels match, every word is heard. `python3 finish_long.sh long/2-outrun LINK '' 'names'` in the sandbox does that test for a few chapters. The recording's job is `job` in timing.json.
 - ALL 18 CHAPTERS ARE BUILT (31 December, evening). 10 min 55 s together. Chapters 13 to 17 were mixed with the narration in the sandbox: every word is heard, levels match the rest.
-- Next: join everything with finish_long.sh, watch the whole contact sheet, check the length, then publish on Sunday 3 January. thumbnail.jpg is ready (scenes/c50.js, `python3 shot.py 50-thumb 2.03`; needs a small 50-thumb.json).
+- Done on 1 January: joined, checked, uploaded. Higgsfield's upload refuses files of 557 MB (error 413); 277 MB went through. Make a big file smaller with `libx265 -preset fast -crf 21 -tag:v hvc1` in sandbox_exec with size xl (about 10 minutes). The upload also wants the header `If-None-Match: *`. thumbnail.jpg is ready (scenes/c50.js, `python3 shot.py 50-thumb 2.03`; needs a small 50-thumb.json).
 - Clips: `film.py NAME part 0 2 tall`. Look at `tall` stills first: openings with two animals side by side are cropped. Fix them in the scene with `K.TALL` (see c7.js), which leaves the wide picture alone. Silent clips go to clips/NAME_silent.mp4; in the sandbox run finish_long.sh for that one chapter and put its NAME_mix.wav on the silent clip.
 - Clip candidates in order: 7-hippo (built), 8-cat, 9-bear, 5-trex, 4-mamba, 10-ostrich, 14-antelope, 17-last. Not 11-cheetah: half its shots are cropped in the tall format and it ends on a teaser ("about to matter"). Do not post one before the long video is public.
 - [x] 0-intro
