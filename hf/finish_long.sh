@@ -26,5 +26,5 @@ sf.write('long.wav',np.concatenate(o),sr);print('length',t)
 P
 ffmpeg -y -v error -f concat -i list.txt -i long.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -ar 48000 -movflags +faststart final.mp4
 ffprobe -v error -show_entries format=duration,size -of csv final.mp4
-[ -n "$3" ] && curl -fsS -o /dev/null -w "upload %{http_code}\n" -X PUT -H 'Content-Type: video/mp4' --upload-file final.mp4 "$3"
+[ -n "$3" ] && curl -fsS -o /dev/null -w "upload %{http_code}\n" -X PUT -H 'Content-Type: video/mp4' -H 'If-None-Match: *' --upload-file final.mp4 "$3"
 echo FINISHED

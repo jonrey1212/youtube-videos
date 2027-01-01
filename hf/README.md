@@ -18,7 +18,7 @@ The user connected his full Higgsfield account and said to go. Narrations no lon
 ## A long video
 1. `long/N-name/timing.json` (whole recording) and `chapters.json` (cut times, which paragraphs belong together). `python3 hf/split.py timing.json chapters.json OUT` gives NAME.json per chapter for longkit's film.py.
 2. Every finished chapter goes to `long/N-name/build/` as NAME.mp4 (silent, about 10 Mbit/s, same settings each time) + NAME_info.json, with one shared sound.py and order.txt. longkit/sound.py picks mood and effects by the first character of the name: change it to the full chapter name.
-3. When all are there: `finish_long.sh`, same way as above. It prints the chapter times. Vertical clips: finish.sh, one folder each.
+3. When all are there: `finish_long.sh`, same way as above. It prints the chapter times. Then, in the same sandbox, `clip.sh long/N-name CHAPTER 'UPLOAD_URL'` for each vertical clip: it mixes, checks every word and uploads.
 
 ## A new recording
 Put the script in the repository, make `{"requests":[...]}` in the sandbox (params: model, use_case voiceover, prompt, dialogue [{text, voice_type, voice_id}], stability, similarity_boost), send it with generate_audio_batch and `{"ref":"sandbox:~/yt/x.json#/requests"}`. Then `python3 listen.py AUDIO SCRIPT OUT.json` there: "bad" may only hold numbers written as digits. Anything else: listen to that spot again with a shorter cut before making it again. Print words and env, and write them here as in batch-2.

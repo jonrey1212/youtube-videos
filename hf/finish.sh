@@ -14,5 +14,5 @@ d=[float(s.check_output(["ffprobe","-v","error","-show_entries","format=duration
 if abs(d[0]-d[1])>.25 or d[2]>d[0]:sys.exit("LENGTHS DO NOT MATCH: wrong sound.py or voice_info.json")
 P
 ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,duration -of csv final.mp4; ffmpeg -hide_banner -i final.mp4 -af volumedetect -vn -f null - 2>&1 | grep -E "mean_|max_"
-[ -n "$3" ] && curl -fsS -o /dev/null -w "upload %{http_code}\n" -X PUT -H 'Content-Type: video/mp4' --upload-file final.mp4 "$3"
+[ -n "$3" ] && curl -fsS -o /dev/null -w "upload %{http_code}\n" -X PUT -H 'Content-Type: video/mp4' -H 'If-None-Match: *' --upload-file final.mp4 "$3"
 echo FINISHED
