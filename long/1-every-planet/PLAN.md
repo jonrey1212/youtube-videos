@@ -25,7 +25,7 @@ Put this line in every YouTube clip description: Full video: How Long Would You 
 Tags for all: what if, planets, space facts, solar system, science, animation, funny, plus the planet.
 - [x] (30 December 2026) 6-uranus.mp4 | What If You Went to Uranus? | In 2018, scientists confirmed what this planet smells like. It's in a real journal. You'd freeze before you noticed, which is the good news. Would you still go?
 - [x] (31 December 2026) 5-saturn.mp4 | What If You Sat on Saturn's Rings? | They look solid. They're not. You find a nice rock, open your chair, and make one bad decision. Would you have thrown the sandwich?
-- [ ] 4-jupiter.mp4 | What If You Tried to Stand on Jupiter? | You step out, and there's nothing to step on. NASA dropped a probe in here once, and it talked for 58 minutes. How long would you last?
+- [x] (1 January 2027) 4-jupiter.mp4 | What If You Tried to Stand on Jupiter? | You step out, and there's nothing to step on. NASA dropped a probe in here once, and it talked for 58 minutes. How long would you last?
 - [ ] 8-earth.mp4 | What If You Got the Last Planet Left? | Seven planets tried to kill you before you could sit down. This one grew the bread. Is it the best one or not?
 - [ ] 3-mars.mp4 | What If You Moved to Mars Without a Suit? | It's seventy degrees at noon, so you text your mom that you live here now. Then you notice the air. Would you still move?
 - [ ] 7-neptune.mp4 | What If You Spent Your Birthday on Neptune? | The wind is faster than sound, and one year takes 165 of ours. Nobody has ever lived long enough to turn one. How old would you be?
