@@ -9,3 +9,4 @@ Sources: smithsonianmag.com (Osborne, hiccups) and Wikipedia; guinnessworldrecor
 
 Used: 1 hiccups (31 December 2026, in READY.md). Its last word times were wrong by half a second and are corrected in 1-hiccups.json. Look at `env` in the file when two words share one time.
 Used: 10 teeth (1 January 2027, in READY.md). Its "Year three" word times were 0.8 s too early and are corrected in 10-teeth.json.
+Used: 4 sheets and 8 spacesuit (1 January 2027, both in READY.md). Word times after pauses were up to 0.5 s off and are corrected in both json files.

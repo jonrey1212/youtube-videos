@@ -21,6 +21,10 @@ TikTok and Instagram ages above are the age when Buffer last refreshed them (31 
 - Read it as "not shown", not as "disliked": leave it out of the medians and do not count it as a loser for planet clips. Cause unknown. Do not delete or repost it.
 - Test: the whale Short (TikTok, 31 December, 7:01 PM). In the hundreds at the next refresh: Saturn was a one-off. Also in single digits: suspect the account, and tell the user in the first line.
 
+## TikTok test decided, 1 January 2027, 4:30 PM
+- Buffer refreshed TikTok at 1:29 PM ET: Jupiter 263 at 1 h (12.1 s watched, 20 likes), whale 156 at 18 h (10.6 s), Saturn 172 at 25 h (11.2 s). Nothing is stuck in single digits, so the account is not being hidden. Saturn was shown late, not blocked. Whale and Saturn are still weak.
+- Jupiter got more views in one hour than whale in 18. Read it again at 24 h before calling it better.
+
 ## Reading, 1 January 2027, noon
 - No winner. Nothing is at three times the median at the same age or near 5,000 views.
 - First loser by the 72 hour rule: Earth on TikTok, 270 at 92 h and no longer moving (sleep has 858 at 80 h). Ocean on Instagram, 272 at 59 h, will very likely be the next one. Different subjects, so no kind of video is stopped.
