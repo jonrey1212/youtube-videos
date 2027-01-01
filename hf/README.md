@@ -3,7 +3,7 @@ The user connected his full Higgsfield account and said to go. Narrations no lon
 
 **The narrator** is the preset voice "Ian": model `elevenlabs_v4`, voice_type `preset`, voice_id `472a562a-4c33-5114-8210-d6ffa1e4e2c5`, stability 0.5, similarity_boost 0.75. Same settings as his own recordings. Never another voice, never changed afterwards.
 
-**Credits**: about 0.6 per 100 characters. A Short is about 3, a 10-minute script about 56. Spend only on narration. At most 80 a week. Check `balance` first: under 100 credits, stop and tell the user. Never buy credits or upgrade. On a rate limit (6 at once), wait and send only the refused one again. Never send a job twice because an answer was slow: look at show_generations first.
+**Credits**: about 0.6 per 100 characters. A Short is about 3, a 10-minute script about 56. Spend only on narration. At most 80 a week (week = Monday to Sunday; used 28 December to 3 January: over the limit already, next spending from Monday 4 January). Check `balance` first: under 100 credits, stop and tell the user. Never buy credits or upgrade. On a rate limit (6 at once), wait and send only the refused one again. Never send a job twice because an answer was slow: look at show_generations first.
 
 **Where things run**: this workspace cannot open Higgsfield's file links (its network settings block them), and files must not be passed across as text. So: pictures are made here, sound is joined there, in `sandbox_exec`, which can read this public repository. Only timings (text) come back here. If `curl -I https://d8j0ntlcm91z4.cloudfront.net` works one day, download the recording here and use the normal kit instead: simpler.
 
