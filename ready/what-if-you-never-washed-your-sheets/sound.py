@@ -123,7 +123,7 @@ add(fx,g('tH')+.05,clank(),.24);add(fx,g('tH')+.30,clank(),.18);horn(g('tH')+.05
 # pull
 add(fx,g('tG')+.25,bp(ns(.3),500,3500)*np.sin(np.pi*np.linspace(0,1,int(.3*sr))),.12);add(fx,g('tPu'),slide(150,330,.75,(1,.6,.4,.3)),.07)
 # the sheet stands up, pulls, tucks him in
-add(fx,g('tX')+.02,boom(),.30);add(wet,g('tX')+.02,pad((31,37,43),1.5,800,.05),.22);add(fx,g('tX')+.05,bp(ns(.45),300,2600)*np.sin(np.pi*np.linspace(0,1,int(.45*sr))),.22)
+add(fx,g('tX')-.06,boom(),.16);add(wet,g('tX')+.02,pad((31,37,43),1.5,500,.05),.12);add(fx,g('tX')-.12,bp(ns(.30),300,1400)*np.sin(np.pi*np.linspace(0,1,int(.30*sr))),.10)
 add(fx,g('tY')+.02,slide(300,1250,.55,(1,.4,.2)),.07);add(fx,g('tY')+.05,wh(.5),.25);add(fx,g('tZ')-.02,lp(ns(.2),420)*np.exp(-q(.2)*16),.8)
 for z in range(3):add(fx,g('tZ')+.24+z*.483,lp(ns(.07),800)*np.exp(-q(.07)*40),.38)
 for z,k_ in enumerate((79,76,72)):add(wet,g('tZ')+.2+z*.33,bell(k_,1.2),.045)
