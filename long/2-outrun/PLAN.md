@@ -3,7 +3,7 @@ Status: READY TO PUBLISH on Sunday 3 January 2027, morning. Joined and checked o
 
 ## READY TO PUBLISH
 - File (277 MB, HEVC, full quality): https://d2ol7oe51mr4n9.cloudfront.net/user_3JKKG8B5Xowpl3QIkOqsdiTvj9i/f4f8a10a-eedc-40b6-b949-46de42cd741f.mp4
-- SMALLFILE
+- Smaller copy of the same file (116 MB, a little softer), only if the big one is refused or times out: https://d2ol7oe51mr4n9.cloudfront.net/user_3JKKG8B5Xowpl3QIkOqsdiTvj9i/41461c24-d4dc-4f3b-86ec-b861402f5a5b.mp4
 - Thumbnail: https://raw.githubusercontent.com/jonrey1212/youtube-videos/uploads/long/2-outrun/thumbnail.jpg
 - Title: Can You Outrun Every Animal on Earth?
 - Tags: what if, can you outrun, animals, animal facts, fastest animals, speed, running, hippo, cheetah, t rex, pronghorn, persistence hunting, science, funny, animation
