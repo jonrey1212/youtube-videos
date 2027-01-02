@@ -1,5 +1,19 @@
 # How to make one "What If" Short
 
+## READ FIRST: never look mass-produced (2 January 2027, overrides anything below that disagrees)
+The user asked for this after reading about YouTube's "inauthentic content" rule. The rule is real (support.google.com/youtube/answer/1311392): no ad money for AI content made with generic templates, for the same character in the same situation with the same outcome, or for a channel that feels repetitive after several videos in a row. Reviewers look at the main theme, the newest and most viewed videos, titles, thumbnails, descriptions and the About page. AI itself is allowed. Our own weak spot: 12 of the first 19 Shorts scripts climb the same ladder ("Minute one. Hour one. Year one.").
+1. Ladder scripts (time or depth steps) never run twice in a row among the evening Shorts. Ladders: 2-venus, 5-ant, hiccups, teeth, sheets, quiet room, no blink, sun off. Not ladders: 4-trex, spacesuit, black hole, never forget, billion, quicksand, giant cat.
+2. New scripts: at most one ladder in six. Use other shapes: one scene in real time, an argument, a myth taken apart, a place tour, a phone call, a countdown, a trial, somebody else's point of view, one fact followed to its silly end. Not every title starts with "What If". Not every ending is a creature, an object that talks back or a loss. Length 15 to 45 seconds, as the story needs.
+3. Look: the counter at the top is a choice, not a standard. Leave it out of at least every second new Short. Change shot rhythm, music key, tempo and mood per video: the beat in sound.py may not be the same as in the last three. Never copy a sound.py bed unchanged.
+4. Every video needs one thing viewers did not know, with the source written down, and its own idea, story and ending.
+5. Descriptions: not always "facts, then a question". Some are one line, some have no question. The first channel comment is different in form each time, and is skipped when there is nothing good to say.
+6. Clips of one long video: never more than two in a row. Mix planets and animals.
+7. Glitch check before anything goes out: view seconds 0 to 3 at full size, every 0.25 seconds; then the whole contact sheet; then every word by the speech checker, and compare word timing and pauses with the script. Something wrong in the first 3 seconds means it does not go out.
+8. Posting: not on all platforms in the same minute. Evening: Instagram about 6:10 PM, YouTube 6:30 to 8:30 PM, TikTok about 7:20 PM, with the minute changed every day. The evidence that scheduling tools cost reach is weak (one seller's study: about 8 to 11% fewer TikTok views on small accounts), so this is cheap insurance, not a cure.
+9. The narrator is an AI voice. TikTok requires a label for realistic AI audio and says the label does not reduce distribution. Set isAiGenerated true in the Buffer metadata on TikTok and Instagram. Never hide or deny that AI is used, here or to a reviewer.
+10. Quality before count: if two good videos a day are not there, post one.
+11. Before applying for YouTube money, go through the newest 30 and the most viewed videos as a reviewer would. Any two that feel like the same video are a reason to wait.
+
 On 28 December 2026 the user rejected three styles, then said this one is "literally exactly what I want": `what-if-you-stopped-sleeping.mp4`, made with `kit/`. Match it. `examples/what-if-you-sank-to-the-bottom-of-the-ocean/` is a second pattern, with outdoor and underwater sets and the current narrator. Everything in `old/`, and the Moon video, was rejected: do not use them.
 
 ## Voice: the narrator the user chose (28 December 2026)
@@ -12,7 +26,7 @@ The user found the old computer voice robotic, so he recorded this narrator hims
 ## Script: this is what makes it work
 - Second person, present tense, deadpan. "You feel amazing. It's four in the morning and you're deep cleaning the fridge."
 - Short, plain sentences that sound spoken. 60 to 85 words, 22 to 33 seconds. Open with "What if you..." or "What if ..." in one line.
-- It is a little story that gets worse in clear steps (day one, day two / one minute, one hour / ten feet, a mile), not a list of facts. One or two real, surprising facts sit inside it, checked against two good sources.
+- It is a little story with a clear line, not a list of facts. Steps (day one, day two) are only one possible shape: see READ FIRST. One or two real, surprising facts sit inside it, checked against two good sources.
 - Everyday, relatable detail beats big words. At least two jokes. The last line is a dry twist that changes what we just saw ("Because he's a coat.").
 - No swearing, gore, sexual content, real people, brands or known characters. Nothing that encourages copying something dangerous.
 
@@ -21,7 +35,7 @@ The user found the old computer voice robotic, so he recorded this narrator hims
 - 5 to 8 shots, 2 to 5 seconds each, mixing wide, medium and tight close-up. Build at least four different sets for each topic, full of small props. Do not reuse the bedroom, fridge, sunrise kitchen or living room scenes: new places every episode, indoors and outdoors.
 - Every set has one strong coloured key light with shadows, a dim opposite-coloured fill, something glowing in frame, and its own colour mood. The character must stay clearly visible: raise the exposure in `F(focus, blur, exposure)` if he is too dark.
 - His pose, eyes, eyebrows and mouth change on every line, and he is always doing something with his hands or a prop. He gets visibly worse or stranger as the story goes on.
-- A counter at the top (`HUD`) that climbs with the story, turning red near the end.
+- A counter at the top (`HUD`) only where it adds a joke or stakes: see READ FIRST.
 - Captions, colours and fonts come from `lib.js`. Keep faces above y 1300 of 1920. Mark 1 key word per caption in `HOT`.
 - Sound: soft beat, one effect for each action, tension drop before the last line, and a click or sting on the twist.
 
